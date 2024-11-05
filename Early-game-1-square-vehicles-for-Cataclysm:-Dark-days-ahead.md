@@ -1,5 +1,3 @@
-# Early game 1 square vehicles for Cataclysm: Dark days ahead
-
 ## Intro
 
 Acquiring a vehicle is one of the first things you should do in Cataclysm: Dark days ahead. It lets you explore the map safely as its faster than zombies and it provides storage space for when you are scavenging. 
