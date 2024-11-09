@@ -1,6 +1,11 @@
+1. [General tips](#general-tips)
+2. [Combat tactics](#combat-tactics)
+3. [Using terrain](#using-terrain)
+4. [Clearing large groups of enemies](#clearing-large-groups-of-enemies)
+
 # General tips
 
-## Avoid fighting whenever possible if:
+## Avoid fighting whenever possible if
 
 * You are encumbered. Ideally you should be below 6 encumbrance on your torso and legs and 5 or below on your feet for max attack speed and dodge. Most backpacks take 300 moves to remove, meaning you want to be more than 3 squares away from an enemy when you remove it. 
 * You don't have a safe route to flee. Make sure to have an escape route if there's a risk of being surrounded.
