@@ -1,0 +1,113 @@
+# General tips
+
+## Avoid fighting whenever possible if:
+
+* You are encumbered. Ideally you should be below 6 encumbrance on your torso and legs and 5 or below on your feet for max attack speed and dodge. Most backpacks take 300 moves to remove, meaning you want to be more than 3 squares away from an enemy when you remove it. 
+* You don't have a safe route to flee. Make sure to have an escape route if there's a risk of being surrounded.
+* You are in an unexplored area where unknown enemies could be attracted by the sound and join the fight.
+* You are not at normal speed/move cost (usually 100). this includes: 
+    * When you have negative status effects (e.g. pain, glare, drunk, tired, winded etc)
+    * When you don't have max stamina. This is one of the most common mistakes I see new people do.
+* More than 1 enemy at the same time. 
+* Standing on a tile with higher move cost than an nearby enemy. 
+* You are grabbed. You almost always want to break the grab first. 
+* Enemies stronger than you. Avoid mi-gos and mutated insects the first day. 
+
+Also see [dodge chance modifiers](Hit-Dodge-chance-table#modifiers) for what affects dodge chance.
+
+# Combat tactics
+
+## Pulling
+
+Try to "pull" only 1-3 hostiles at a time and run back to a safe area (and preferably with advantageous terrain). You can press `Shift + v` to see which hostiles can see you. 
+
+## Kiting
+
+If you have a fast weapon or a weapon with range attack you can usually kite enemies without getting hit. 
+
+If you press wait `[5]` until they are near you, you should be able to get a free hit on every starting zombie except runners and dogs. You'll also get +1/+2 to hit bonus from brawling. After hitting them, walk or run away until they are more than 1 square away and repeat. It's best to have them come at you diagonally. Firstly it has a higher move cost to move diagonally, and secondly its harder to get surrounded. 
+
+If you have a fast attack speed weapon (<90 movecost) you can do kite most hostiles when they are at the square next to you. If you have a reach attack weapon, such as a spear, with 180 movecost or less, you can do this when they are two squares away. 
+
+Some flying quick enemies, such as wasps, manhacks and flesh raptors, can't be kited.
+
+Some quick enemies such as runners, dogs and mi-gos can be kited using the terrain.
+
+# Using terrain
+
+You should always try to use terrain to your benefit. Lure them into a high move cost tile that you can hit standing on a low cost move tile. If you have a fast weapon and they stand on a 400 move cost tile, you generally get several free hits in before they can attack you. At the start it can be worth it to drag a bike/motorcycle along just to have access to it's 400 move cost tiles.
+
+You can press `x` to move over the tile to se its move cost, or hover the tile with your mouse.
+
+## Calculate move cost for walking
+
+Move cost is calculated as follows:
+
+$\text{move cost} = (\text{move cost} + \text{move cost}) / 2$
+
+If you move diagonally, multiply by 1.42.
+
+Example: We move orthogonality over a two tile table with 200 move cost starting from a regular floor with 100 move cost:
+
+| Step no | Start tile  | End Tile    | Step move cost     | Total move Cost |
+| --:     | --          | --          | --:                | --:             |                 
+| 1       | Floor (100) | Table (200) | (100+200)/2 = 150  | 150             |
+| 2       | Table (200) | Table (200) | (200+200)/2 = 200  | 350             |
+| 3       | Table (200) | Floor (100) | (200+100)/2 = 150  | 500             |
+
+## Common move costs
+
+### Action move cost
+
+* Move orthogonality base cost (100)
+* Move diagonally base cost (142)
+* Move up/down stairs (100)
+* Open door/window (100)
+* Close door/window (90)
+* Climb up downspout (750)
+* Climb down downspout (200)
+* Clump up chain link fence (450)
+* Clump down chain link fence (50)
+* Open/close mechanical winch (1800)
+* Eating a pill base cost (500)
+* Starting a vehicle (100)
+* Dropping what's in your hand (0)
+
+### Tiles with 400 move cost
+
+* Most vehicle tiles
+* Most shrubs and bushes
+* Window frame with shattered glass
+* Deep water
+* Shallow pit
+* Pile of rubble
+
+### Other tiles with their movecost
+
+* Empty window frame (200)
+* Dumpster (250)
+* Stone half wall (200)
+* Fence/railing (150)
+* Pit (500)
+* Outdoors
+  * Underbush (300)
+  * Mound of rocks (250)
+  * Tall grass (200)
+  * Ferns/Long grass (150)
+  * Shallow water (250)
+  * Shallow water with cattails (300)
+* Furniture
+   * Bed (250)
+   * Most tables and counters (200)
+   * Most chairs and benches (150)
+   * Most other furniture (200)
+
+## Misc move cost tips
+
+It's always good to know the move cost for things you might want to do in combat. Time them in a safe environment before heading out. Some examples you of actions you might want to know the precise timing of:
+
+* How long it takes to reload the gun you are using.
+* How long it takes to draw your weapon from a sheath, holster or bag.
+* How long it takes to equip your weapon from the ground.
+* How long it takes to equip light, and throw a Molotov grenade.
+* How long it takes to drop an encumbering backpack and pick it up again.
