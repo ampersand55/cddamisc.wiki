@@ -30,7 +30,7 @@ Try to "pull" only 1-3 hostiles at a time and run back to a safe area (and prefe
 
 If you have a fast weapon or a weapon with range attack you can usually kite enemies without getting hit. 
 
-If you press wait `[5]` until they are near you, you should be able to get a free hit on every starting zombie except runners and dogs. You'll also get +1/+2 to hit bonus from brawling. After hitting them, walk or run away until they are more than 1 square away and repeat. It's best to have them come at you diagonally. Firstly it has a higher move cost to move diagonally, and secondly its harder to get surrounded. 
+If you press wait `5` until they are near you, you should be able to get a free hit on every starting zombie except runners and dogs. You'll also get +1/+2 to hit bonus from brawling. After hitting them, walk or run away until they are more than 1 square away and repeat. It's best to have them come at you diagonally. Firstly it has a higher move cost to move diagonally, and secondly its harder to get surrounded. 
 
 If you have a fast attack speed weapon (<90 movecost) you can do kite most hostiles when they are at the square next to you. If you have a reach attack weapon, such as a spear, with 180 movecost or less, you can do this when they are two squares away. 
 
