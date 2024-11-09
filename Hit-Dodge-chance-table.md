@@ -1,3 +1,6 @@
+1. [Dodge chance table](#dodge-chance-table)
+2. [Modifiers](#modifiers)
+
 Dodge is the absolut best defensive stat for melee combat. It's almost never worth it to get above 5-10 encumbrance in the start of the game, the extra dodge is better than most armors. 
 
 The dodge chance follows a cumulative normal distribution with the mean being $\text{dodge}-\text{attack}$ and the standard deviation being $2.5$. So if a regular zombie with 4 attack attacks you and you have 6 dodge skill you have a 78.81% chance to dodge the attack, barring any other modifiers.
