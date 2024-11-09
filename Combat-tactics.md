@@ -160,7 +160,7 @@ They can be used to kill chasing hostiles if you time it right.
 
 For making the dynamite, you can get sulfuric acid from disassembling vehicle batteries, nitric acid can be made using sulfuric acid + saltpater (applied science 4) or from liquid ammonia (applied science 5). The recipes can be found in books. You can get 2L metal tanks by disassembling lawnmowers or small fire extinguishers.
 
-Note that explosives are loud and will attract hostiles from far away.
+Note that fire can damage or destroy items and that explosives are loud and will attract hostiles from far away.
 
 Tip: If a grenade or pipebomb is about to explode near you, lie down to not get hit by shrapnel. 
 
