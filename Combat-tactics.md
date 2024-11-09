@@ -1,6 +1,6 @@
 1. [General tips](#general-tips)
 2. [Combat tactics](#combat-tactics)
-3. [Using terrain](#using-terrain)
+3. [Using terrain and move cost mechanics](#using-terrain-and-move-cost-mechanics)
 4. [Clearing large groups of enemies](#clearing-large-groups-of-enemies)
 
 # General tips
@@ -38,21 +38,30 @@ Some flying quick enemies, such as wasps, manhacks and flesh raptors, can't be k
 
 Some quick enemies such as runners, dogs and mi-gos can be kited using the terrain.
 
-# Using terrain
+# Using terrain and move cost mechanics
 
 You should always try to use terrain to your benefit. Lure them into a high move cost tile that you can hit standing on a low cost move tile. If you have a fast weapon and they stand on a 400 move cost tile, you generally get several free hits in before they can attack you. At the start it can be worth it to drag a bike/motorcycle along just to have access to it's 400 move cost tiles.
 
 You can press `x` to move over the tile to se its move cost, or hover the tile with your mouse.
 
-## Calculate move cost for walking
+## Calculate move cost for moving
 
 Move cost is calculated as follows:
 
 $\text{move cost} = (\text{move cost} + \text{move cost}) / 2$
 
-If you move diagonally, multiply by 1.42.
+### Move cost modifiers
 
-Example: We move orthogonality over a two tile table with 200 move cost starting from a regular floor with 100 move cost:
+| Action | Percent of original movecost |
+| -- | --: |
+| Moving diagonally | 142 % |
+| Running | 50 % |
+| Crouching | 200 % |
+| Crawling | 600 % | 
+
+### Example
+
+We move orthogonality over a two tile table with 200 move cost starting from a regular floor with 100 move cost:
 
 | Step no | Start tile  | End Tile    | Step move cost     | Total move Cost |
 | --:     | --          | --          | --:                | --:             |                 
