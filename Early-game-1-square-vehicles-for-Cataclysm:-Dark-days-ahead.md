@@ -16,7 +16,6 @@ It's in my opinion generally better to pull along a small vehicle to use as stor
 6. [How to get items](#how-to-get-items)
    - [Scavenging](#scavenging)
    - [Recipes](#recipes)
-7. [Misc](#misc)
 
 ---
 
@@ -300,10 +299,3 @@ Get long strings by [e]xamining windows and [t]ear down the curtains.
 - nail (20)
 
 </details>
-
-
-# Misc
-
-- Version 1.00
-- Tested on Cataclysm-DDA experimental build 2024-11-05-0400
-- By [u/Amperand55](https://www.reddit.com/user/Ampersand55/) @ reddit
