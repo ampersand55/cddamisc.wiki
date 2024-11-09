@@ -13,7 +13,7 @@
 * You are grabbed. You almost always want to break the grab first. 
 * Enemies stronger than you. Avoid mi-gos and mutated insects the first day. 
 
-Also see [dodge chance modifiers](Hit-Dodge-chance-table#modifiers) for what affects dodge chance.
+Generally try to maximize your dodge chance. See [dodge chance modifiers](Hit-Dodge-chance-table#modifiers) for what affects dodge chance.
 
 # Combat tactics
 
@@ -111,3 +111,33 @@ It's always good to know the move cost for things you might want to do in combat
 * How long it takes to equip your weapon from the ground.
 * How long it takes to equip light, and throw a Molotov grenade.
 * How long it takes to drop an encumbering backpack and pick it up again.
+
+# Clearing large groups of enemies
+
+## Fire
+
+Generally the best way to clear large groups of enemies is by fire. To clear towns, set a 2x2 fire in every third building. Most hostiles will be attracted by the noise and suicide into the fire. Fire can spread via bushes, trees and wooden fences, so if you don't want the fire to spread you might want to make sure the building you set on fire is isolated.
+
+Molotovs are also a great way to kill hostiles with fire. You might want to pick up all glass bottles you can find at the start and use the practice recipe to get your throwing skill upp to 3 before you use one.
+
+## Explosives
+
+I find pipebombs the most useful type of explosive due to its high shrapnel damage. You can often find canvas sacks of commercial fertilizer in hardware stores which you can make into ammonium nitrate pellets enough for two pipebombs if you use the recipe with a volatile explosive. 
+
+If you find HEAD or HE rounds, they can be disassembled into composition B which can be used to make military explosive pipebombs.
+
+A pipebomb can kill *any* hostile in the game if they stand on it when it explodes.
+
+Tip: If a grenade or pipebomb is about to explode near you, lie down to not get hit by shrapnel. 
+
+## Make them fight each other
+
+You can often pull mi-gos, triffids, fungals, wasps and other mutated wildlife etc into a town and make them fight the zombies there. Enemies in the game will usually attack the closest of any hostile faction. Just make sure you are not within sight range when they've cleared the zombies.
+
+## Ram them with a vehicle
+
+The vehicle will get damaged, so don't use your only vehicle to ram enemies. This can be a good option if you have a spare APC, Humvee or Road Roller. Typically you want to go about 10 tiles per turn to damage them. 
+
+## Lure them away
+
+Often it's simplest to just lure the enemies away. This works best using a vehicle, a truck horn makes a lot of noise and can lure hostiles from far away.
