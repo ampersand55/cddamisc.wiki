@@ -138,6 +138,8 @@ Generally the best way to clear large groups of enemies is by fire. To clear tow
 
 Molotovs are also a great way to kill hostiles with fire. You might want to pick up all glass bottles you can find at the start and use the practice recipe to get your throwing skill upp to 3 before you use one.
 
+Note that fire can damage or destroy items. Don't expect to get loot from zombies killed in fire.
+
 ## Explosives
 
 I find pipebombs the most useful type of explosive due to its high shrapnel damage. You can often find canvas sacks of commercial fertilizer in hardware stores which you can make into ammonium nitrate pellets enough for two pipebombs if you use the recipe with a volatile explosive. 
@@ -157,6 +159,8 @@ Another way to use them is at night. Go to the middle of an intersection, make a
 They can be used to kill chasing hostiles if you time it right. 
 
 For making the dynamite, you can get sulfuric acid from disassembling vehicle batteries, nitric acid can be made using sulfuric acid + saltpater (applied science 4) or from liquid ammonia (applied science 5). The recipes can be found in books. You can get 2L metal tanks by disassembling lawnmowers or small fire extinguishers.
+
+Note that explosives are loud and will attract hostiles from far away.
 
 Tip: If a grenade or pipebomb is about to explode near you, lie down to not get hit by shrapnel. 
 
