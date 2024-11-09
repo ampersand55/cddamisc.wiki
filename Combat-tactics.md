@@ -144,7 +144,19 @@ I find pipebombs the most useful type of explosive due to its high shrapnel dama
 
 If you find HEAD or HE rounds, they can be disassembled into composition B which can be used to make military explosive pipebombs.
 
+Makayla Sanchez (Arsonist) in the refugee center to the left of the entrance sells fuses, pipebombs, molotov cocktails and commercial fertilizer. 
+
 A pipebomb can kill *any* hostile in the game if they stand on it when it explodes.
+
+Dynamite bombs are similar to pipebombs. They do more damage, have a longer fuse (20 seconds) and can't be thrown that long. 
+
+They are best used utilized by throwing/dropping them out of a vehicle. Honk your horn as you drop them to lure zombies to the location. 
+
+Another way to use them is at night. Go to the middle of an intersection, make a loud noise, drop the dynamite bomb at your location and run away. Hostiles will be lured to the location where you made the noise and hopefully stand on top of the dynamite bomb as it goes of.
+
+They can be used to kill chasing hostiles if you time it right. 
+
+For making the dynamite, you can get sulfuric acid from disassembling vehicle batteries, nitric acid can be made using sulfuric acid + saltpater (applied science 4) or from liquid ammonia (applied science 5). The recipes can be found in books. You can get 2L metal tanks by disassembling lawnmowers or small fire extinguishers.
 
 Tip: If a grenade or pipebomb is about to explode near you, lie down to not get hit by shrapnel. 
 
