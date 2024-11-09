@@ -4,8 +4,6 @@ The dodge chance follows a cumulative normal distribution with the mean being $\
 
 # Dodge chance table
 
-
-
 <sub>Dodge skill</sub> \ <sup>Attack skill</sup> | <sup>0</sup> | <sup>1</sup> | <sup>2</sup> | <sup>3</sup> | <sup>4</sup> | <sup>5</sup> | <sup>6</sup> | <sup>7</sup> | <sup>8</sup> | <sup>9 | <sup>10</sup>
 :--: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --:
 <sup>0</sup>| <sup>50.00%</sup> | <sup>34.46%</sup> | <sup>21.19%</sup> | <sup>11.51%</sup> | <sup>5.48%</sup> | <sup>2.28%</sup> | <sup>0.82%</sup> | <sup>0.26%</sup> | <sup>0.07% | <sup>0.02% | <sup>0.00%
@@ -41,6 +39,8 @@ The dodge chance follows a cumulative normal distribution with the mean being $\
 <sup>15</sup> | <sup>100.00%</sup> | <sup>100.00%</sup> | <sup>100.00%</sup> | <sup>100.00%</sup> | <sup>100.00%</sup> | <sup>100.00%</sup> | <sup>99.98%</sup> | <sup>99.93%</sup> | <sup>99.74%</sup> | <sup>99.18%</sup> | <sup>97.72%
 <sup>15.5</sup> | <sup>100.00%</sup> | <sup>100.00%</sup> | <sup>100.00%</sup> | <sup>100.00%</sup> | <sup>100.00%</sup> | <sup>100.00%</sup> | <sup>99.99%</sup> | <sup>99.97%</sup> | <sup>99.87%</sup> | <sup>99.53%</sup> | <sup>98.61%
 <sup>16</sup> | <sup>100.00%</sup> | <sup>100.00%</sup> | <sup>100.00%</sup> | <sup>100.00%</sup> | <sup>100.00%</sup> | <sup>100.00%</sup> | <sup>100.00%</sup> | <sup>99.98%</sup> | <sup>99.93%</sup> | <sup>99.74%</sup> | <sup>99.18%
+
+# Modifiers
 
 ## Here are some positive dodge modifiers:
 
