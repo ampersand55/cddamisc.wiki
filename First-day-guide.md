@@ -2,7 +2,7 @@ This is for people who's completed the tutorial and have tried playing a few tim
 
 # Standard evacuee/survivor start
 
-1. Walk up to a computer and do the `contact us` to see refugee center, the computer will also provide light.
+1. Walk up to a computer and do the `Contact Us` and `Make a note of the location` to see refugee center, the computer will also provide light.
 2. Do the practice recipe `athletics (beginner)` until you get level 1 and 2.
 3. Do the practice recipe `dodge (beginner)` until you get level 1.
    * (optional) Do the practice recipes `unarmed (beginner)` until you get level 1, `computer (beginner)` to level 2. 
@@ -38,9 +38,9 @@ Kill any the monster one by one using [pulling and kiting](Combat-tactics#combat
 
 ## Dealing with specific monsters.
 
-### Ferals 
+**Ferals**
 
-Stone-throwing ferals are hard to deal with at the start with low stats, skills and armor as you can't kite them well when they can throw stone at you from a distance.
+Stone-throwing ferals might be the hardest standard hostile to deal with at the start with low stats, skills and equipment as you can't kite them well when they can throw stone at you from a distance.
 
 Some notes:
 
@@ -53,15 +53,27 @@ Some notes:
 
 Best is to run out of their sight range, and make sure you can hit them as soon as they can see you. 
 
-### Zombie soldiers
+### Fast hostiles
 
-Zombie soldiers are a pain to deal with using only a cudgel with low level skill. As they are quite slow, you can often just lure them into a forest and lose them there. 
+Faster than you so they can't be kited on open ground. Using terrain is crucial.
 
-If you do have to kill one at the start, you might want to make a higher damage weapon like a quarterstaff to deal with them, or set some shrubs or bushes on fire and lure the Zombie soldiers into them.
+Monsters include zombie runners, zombie dogs.
 
-### Zombie runner
+### Slow, high armor hostiles
 
-Faster than you so they can't be kited on open ground. 
+They are a pain to kill using only a cudgel with low level skill.
+
+As they are quite slow, you can often just lure them into a forest and lose them there. They usually have good loot, so it might be a good idea to kill them later. Feral cops and zombie cops have a chance to drop riot gear, the best early game armor, and zombie soldiers can drop m4 carbines and grenades.
+
+If you do have to kill one at the start, you might want to make a higher damage weapon like a quarterstaff to deal with them, or set some shrubs or bushes on fire and lure the hostiles into them.
+
+Monsters include zombie soldiers, feral cops, zombie cops.
+
+### Non-zombies 
+
+Overmap specials that spawn hostiles, fungaloids, triffids, blobs, ants and portals. You can sometimes these zombies them into towns to clear them, which can make looting easier, but they make anything in their range unsuitable for long term habitation. 
+
+Fights with mi-gos, wasps and dermatiks should be avoided at the start, they will catch and kill any normal level starting character. But if you can lure them into a town they can clear a lot of hostiles before they die. 
 
 # If you need to abort
 
@@ -101,9 +113,65 @@ Note that forests can be dangerous, and you should ideally only forage the outsk
 
 Setting fire to 2-3 adjacent wooden squares usually ensures that the fire spreads quickly. When you set a building on fire, all hostiles will be attracted to the sound of it collapsing and suicide into it as long as you're not in their sight range. Then try to lure other enemies into the burning building by pulling them near it and then disappear out of their line of sight. 
 
+# If you simply want an easier early game
 
+As the game is procedurally generated, you'll inevitable get some starts that are much harder than others. Sometimes restarting with the same settings will get you an easier game by the nature of random variance.
 
-# Making a better character
+But if you consistently die to the point of you not having fun, there are some things you can do at character creation to make it easier.
 
-If you can't seem to get any of this to work, you could make a better starting character.
+## Full moon first nights
+
+In the `DESCRIPTION` tab on character creation, press `#` to set cataclysm (and game) start date and set it to `day 72` and hour 8. This means you'll get a full moon the first couple of nights. 
+
+When there's full moon and clear weather, you get the same vision range as if it was the day, but zombies can't see you. This makes night raiding towns quite easy, you only need to break their short vision range. In this scenario, you can stay at the evac shelter until around 21:00, and then scavenge the town with much less risk. 
+
+You get a similar advantage by selecting the trait `Night Vision` at character creation.
+
+## Making a more powerful starting character
+
+With a more powerful starting character you can often engage enemies in melee straight on without resorting to kiting. 
+
+### Profession
+
+Starting as a gym teacher, baseball player, lumberjack or fire fighter will start you with a good melee weapon and decent offensive combat skills. 
+
+### Stats
+
+Dexterity is generally the best stat whatever your play style is, followed by strength. The extra bash damage from strength really helps at the start.
+
+### Traits
+
+Some good traits for early-game survivability are:
+
+**Fast reflexes** will give you a permanent +3 dodge. If you combine that with high dexterity you'll be extremely hard to hit in close combat, assuming you're unencumbered. Insanely good at any stage of the game for a melee character.
+
+**Quick** is simply a good all-round trait. 10% faster movement, 10% faster attack speed. With this you can out-walk zombie dogs and zombie runners assuming no negative status effects.
+
+**Fleet-footed** gives you 15% faster movement speed on even ground. With this you can out-walk zombie dogs and zombie runners assuming no negative status effects.
+
+**Indefatigable**, as running low or out of stamina is the most common cause of most deaths in the game.
+
+### Skills
+
+Bashing weapons and dodge are the best skills for the play style in this guide.
+
+### Good and tested starting character
+
+This starting character relies on very high dodge value for the start and should be able to beat most zombies 1 vs 1 without even getting hit. You get +3 dodge from profession Ballroom dancer, +6 from dexterity, +3 from fast reflexes to a total of 12, which should give you 99%+ dodge chance against all starting zombies, see [this dodge table](Hit-Dodge-chance-table)
+
+It should play out about the same as the rest of the guide, with the exception that it doesn't start with a pocket knife. Try finding a medical scissors in the basement. If you can't find one, make a makeshift knife. As you don't need to kite with this build, you can make a quarterstaff instead of a cudgel, it will be better against high-armor zombies but drain more stamina. 
+
+**Scenario**: Evacuee
+
+**Profession**: Ballroom dancer
+
+**Stats**: 
+* Strength: 10 (So you can drag heavy furniture around)
+* Dexterity: 12
+* Intelligence: 8
+* Perception: 9 (Gives 1 extra square night vision)
+
+**Traits**: Fast reflexes
+
+**Skills**: None
 
