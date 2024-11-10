@@ -1,7 +1,10 @@
 This is for people who's completed the tutorial and have tried playing a few times but have trouble getting through the first couple of days. This is for a standard evacuee/survivor start
 
 1. [In the evac shelter](#in-the-evac-shelter)
-2. [Approaching a town]
+2. [Approaching a town](#approaching-a-town)
+3. [If you need to abort](#if-you-need-to-abort)
+4. [The goal is to reach any building in the nearest town safely and set it on fire](#the-goal-is-to-reach-any-building-in-the-nearest-town-safely-and-set-it-on-fire)
+5. [If you simply want an easier early game](#if-you-simply-want-an-easier-early-game)
 
 # In the evac shelter
 
@@ -115,6 +118,32 @@ Note that forests can be dangerous, and you should ideally only forage the outsk
 # The goal is to reach any building in the nearest town safely and set it on fire. 
 
 Setting fire to 2-3 adjacent wooden squares usually ensures that the fire spreads quickly. When you set a building on fire, all hostiles will be attracted to the sound of it collapsing and suicide into it as long as you're not in their sight range. Then try to lure other enemies into the burning building by pulling them near it and then disappear out of their line of sight. 
+
+## Your first base
+
+When zombies within a couple of blocks are cleared, look for a building that's on the outskirts of town to set up camp. If possible with access to water, a fireplace and a bed. 
+
+Then `[g]rab` a rolling trash can, and start scavenging. 
+
+In the first round we typically want to find:
+
+* Tools
+    * Hammer
+    * Screwdriver
+    * Lighter
+    * Candle
+    * Flashlight
+    * X-Acto knife
+    * Wood saw or bow saw
+    * Adjustable wrench
+    * Hacksaw
+    * Cordless drill or power drill
+* Medicine
+    * Antiseptic or hydrogen peroxide
+    * Bandages, medical gauze or hemostatic powder
+* Some food and drink
+
+
 
 # If you simply want an easier early game
 
