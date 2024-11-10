@@ -1,6 +1,7 @@
 This is for people who's completed the tutorial and have tried playing a few times but have trouble getting through the first couple of days. This is for a standard evacuee/survivor start
 
-1. [In the evac shelter]()
+1. [In the evac shelter](#in-the-evac-shelter)
+2. [Approaching a town]
 
 # In the evac shelter
 
@@ -32,13 +33,13 @@ Now we're ready to head out. We could make more stuff, but we don't want to wast
 
 Ultimately we would like to reach our nearest town, but it can be a good idea to scout around for other overmap places with less hostiles first and try to score a vehicle or a better weapon. Always be on the lookout for good stuff. Press `shift+v` to list items and monsters around the player. Switch between the monster view and item view with `tab`. On the item view, press `s` to sort by category. 
 
-# Getting near a town
+# Approaching a town
 
 Try to approach the residential area if possible and preferably via some advantageous terrain you can exploit. If you don't have any advantageous terrain to use, you can create wooden frames and deploy them for 400 movement squares. Having them in a 2x2 pattern often means you can run around them. 
 
 Kill any the monster one by one using [pulling and kiting](Combat-tactics#combat-tactics). If you get damaged, or suffer any other modifiers that makes your move-speed lower than 100, it's better to abort and regroup than to keep pressing. 
 
-## Dealing with specific monsters.
+## Dealing with specific monsters
 
 **Ferals**
 
