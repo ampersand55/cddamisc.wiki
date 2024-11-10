@@ -1,8 +1,10 @@
-This is for people who's completed the tutorial and have tried playing a few times but have trouble getting through the first couple of days.
+This is for people who's completed the tutorial and have tried playing a few times but have trouble getting through the first couple of days. This is for a standard evacuee/survivor start
 
-# Standard evacuee/survivor start
+1. [In the evac shelter]()
 
-1. Walk up to a computer and do the `Contact Us` and `Make a note of the location` to see refugee center, the computer will also provide light.
+# In the evac shelter
+
+1. Walk up to a computer and do the `Contact Us` and `Make a note of the location` to see refugee center, the computer will also provide light for crafting.
 2. Do the practice recipe `athletics (beginner)` until you get level 1 and 2.
 3. Do the practice recipe `dodge (beginner)` until you get level 1.
    * (optional) Do the practice recipes `unarmed (beginner)` until you get level 1, `computer (beginner)` to level 2. 
@@ -155,7 +157,7 @@ Some good traits for early-game survivability are:
 
 Bashing weapons and dodge are the best skills for the play style in this guide.
 
-### Good and tested starting character
+### A good and tested build for early game survival and combat
 
 This starting character relies on very high dodge value for the start and should be able to beat most zombies 1 vs 1 without even getting hit. You get +3 dodge from profession Ballroom dancer, +6 from dexterity, +3 from fast reflexes to a total of 12, which should give you 99%+ dodge chance against all starting zombies, see [this dodge table](Hit-Dodge-chance-table)
 
@@ -174,4 +176,3 @@ It should play out about the same as the rest of the guide, with the exception t
 **Traits**: Fast reflexes
 
 **Skills**: None
-
