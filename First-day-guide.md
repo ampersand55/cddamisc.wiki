@@ -1,10 +1,23 @@
 This is for people who's completed the tutorial and have tried playing a few times but have trouble getting through the first couple of days. This is for a standard evacuee/survivor start
 
-1. [In the evac shelter](#in-the-evac-shelter)
-2. [Approaching a town](#approaching-a-town)
-3. [If you need to abort](#if-you-need-to-abort)
-4. [The goal is to reach any building in the nearest town safely and set it on fire](#the-goal-is-to-reach-any-building-in-the-nearest-town-safely-and-set-it-on-fire)
-5. [If you simply want an easier early game](#if-you-simply-want-an-easier-early-game)
+- [In the evac shelter](#in-the-evac-shelter)
+- [Approaching a town](#approaching-a-town)
+  - [Dealing with specific monsters](#dealing-with-specific-monsters)
+    - [Fast hostiles](#fast-hostiles)
+    - [Slow, high armor hostiles](#slow-high-armor-hostiles)
+    - [Non-zombies](#non-zombies)
+- [If you need to abort](#if-you-need-to-abort)
+  - [Making food](#making-food)
+- [The goal is to reach any building in the nearest town safely and set it on fire.](#the-goal-is-to-reach-any-building-in-the-nearest-town-safely-and-set-it-on-fire)
+  - [Your first base](#your-first-base)
+- [If you simply want an easier early game](#if-you-simply-want-an-easier-early-game)
+  - [Full moon first nights](#full-moon-first-nights)
+  - [Making a more powerful starting character](#making-a-more-powerful-starting-character)
+    - [Profession](#profession)
+    - [Stats](#stats)
+    - [Traits](#traits)
+    - [Skills](#skills)
+    - [A good and tested build for early game survival and combat](#a-good-and-tested-build-for-early-game-survival-and-combat)
 
 # In the evac shelter
 
