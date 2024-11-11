@@ -29,11 +29,11 @@ Skills
 - none
 
 Tools
-- 1 tool with bolt turning of 2 or more.
+- [bolt turning of 2 or more](https://cdda-guide.nornagon.net/tool_quality/WRENCH)
 
 Components
-- wheelbarrow
-- 1 foot crank
+- [wheelbarrow](https://cdda-guide.nornagon.net/vehicle/wheelbarrow)
+- 1 [foot crank](https://cdda-guide.nornagon.net/item/foot_crank)
 
 Resulting vehicle
 ```
@@ -62,15 +62,15 @@ Skills
 - Fabrication (1)
 
 Tools
-- 1 tool with bolt turning of 2 or more.
-- 1 tool with hammering of 2 or more.
-- 1 tool with screw driving of 1 or more.
+- [bolt turning of 2 or more](https://cdda-guide.nornagon.net/tool_quality/WRENCH)
+- [hammering of 2 or more](https://cdda-guide.nornagon.net/tool_quality/HAMMER)
+- [screw driving of 1 or more](https://cdda-guide.nornagon.net/tool_quality/SCREW)
 
 Components
-- bicycle or motorcycle
-- foot crank
-- 27" bicycle wheel
-- industrial trash can
+- any type of bicycle or motorcycle
+- [foot crank](https://cdda-guide.nornagon.net/item/foot_crank)
+- [27" bicycle wheel](https://cdda-guide.nornagon.net/item/wheel_bicycle)
+- [industrial trash can](https://cdda-guide.nornagon.net/item/trashcan_large)
 
 Resulting vehicle
 ```
@@ -109,15 +109,15 @@ Skills
 - Mechanics (2)
 
 Tools
-- 1 tool with bolt turning of 2 or more.
-- 1 tool with hammering of 2 or more.
+- [bolt turning of 2 or more](https://cdda-guide.nornagon.net/tool_quality/WRENCH)
+- [hammering of 2 or more](https://cdda-guide.nornagon.net/tool_quality/HAMMER)
 
 Components
-- wooden frame (for structural frame)
-- wooden frame (for wooden aisle)
-- wooden wheel mount
-- foot crank
-- 27" bicycle wheel
+- [wooden frame](https://cdda-guide.nornagon.net/vehicle_part/frame_wood) (for structural frame)
+- [wooden frame](https://cdda-guide.nornagon.net/vehicle_part/frame_wood) (for wooden aisle)
+- [wooden wheel mount](https://cdda-guide.nornagon.net/item/wheel_mount_wood)
+- [foot crank](https://cdda-guide.nornagon.net/item/foot_crank)
+- [27" bicycle wheel](https://cdda-guide.nornagon.net/item/wheel_bicycle)
 
 Resulting vehicle
 ```
@@ -143,17 +143,17 @@ Skills
 - Mechanics (2)
 
 Tools
-- 1 tool with bolt turning of 2 or more.
-- 1 tool with hammering of 2 or more.
-- 1 tool with drilling 1 or more.
+- [bolt turning of 2 or more](https://cdda-guide.nornagon.net/tool_quality/WRENCH)
+- [hammering of 2 or more](https://cdda-guide.nornagon.net/tool_quality/HAMMER)
+- [drilling 1 or more](https://cdda-guide.nornagon.net/tool_quality/DRILL)
 
 Components
 - any vehicle with vehicle controls
-- wooden wheel mount 
 - jerry can or 60l tank
 - small engine
-- 27" bicycle wheel
-- industrial trash can
+- [wooden wheel mount](https://cdda-guide.nornagon.net/item/wheel_mount_wood)
+- [27" bicycle wheel](https://cdda-guide.nornagon.net/item/wheel_bicycle)
+- [industrial trash can](https://cdda-guide.nornagon.net/item/trashcan_large)
 
 Resulting vehicle:
 ```
@@ -194,11 +194,11 @@ Resulting vehicle:
 
 
 Upgrades you might want to consider for all vehicles:
-- cloth roof to protect from rain and glare.
-- truck horn to lure zombies. 
-- bike rack to turn it into a 2 square vehicle. Either for extra storage or a boom crane.
-- seat belt or 5 point harness if you crash.
-- cargo lock so npcs can't steal your stuff.
+- [cloth roof](https://cdda-guide.nornagon.net/vehicle_part/roof_cloth) to protect from rain and glare.
+- [truck horn](https://cdda-guide.nornagon.net/vehicle_part/horn_big) to lure zombies. 
+- [bike rack](https://cdda-guide.nornagon.net/vehicle_part/bike_rack) to turn it into a 2 square vehicle. Either for extra storage or a [boom crane](https://cdda-guide.nornagon.net/vehicle_part/crane_medium_internal).
+- [seat belt](https://cdda-guide.nornagon.net/vehicle_part/seatbelt) or [5 point harness](https://cdda-guide.nornagon.net/vehicle_part/seatbelt_heavyduty) if you crash.
+- [cargo lock](https://cdda-guide.nornagon.net/vehicle_part/cargo_lock) so npcs can't steal your stuff.
 
 
 Upgrades you might want to consider for vehicles with batteries:
@@ -213,16 +213,16 @@ Upgrades you might want to consider for vehicles with batteries:
 
 
 Upgrades you might want to consider when you have welding:
-- switch the industrial trash can with a cargo space for more storage
+- switch the industrial trash can with a [cargo space](https://cdda-guide.nornagon.net/vehicle_part/cargo_space) for more storage
 - muffler to be quieter
 - damage reduction
-  - shock absorber or rebar reinforcement
-  - steel plating 
+  - [shock absorber](https://cdda-guide.nornagon.net/vehicle_part/spring_plate) or [rebar reinforcement](https://cdda-guide.nornagon.net/vehicle_part/rebar_plate)
+  - [steel plating](https://cdda-guide.nornagon.net/vehicle_part/plating_steel)
 - weapon
-  - turrent mount
-  - turrent control unit
+  - [turret mount](https://cdda-guide.nornagon.net/vehicle_part/turret_mount)
+  - [turret control unit](https://cdda-guide.nornagon.net/vehicle_part/controls_turret)
   - mounted weapon
-  - drive by wire controls for it to be remote controlls
+  - [drive by wire controls](https://cdda-guide.nornagon.net/vehicle_part/drive_by_wire_controls) for it to be remote controlls
 
 ---
 
@@ -232,19 +232,19 @@ Upgrades you might want to consider when you have welding:
 
 | Item  | How to get |
 | :--- | --- |
-| Foot crank (aka pedals) | Disassemble an ergometer (exercise bike) |
-| 0.05 L engine | Disassemble a lawn mower or jackhammer |
-| Other engines | Remove it from another small vehicle |
-| Industrial trash (359.61 L) | Remove from a rolling trash can you can find in front of residential houses. |
-| Steel jerry can (20 L) | Disassemble a large fire extinguisher or  remove tank from vehicles |
-| Metal tank (60 L) | Disassemble standing tank, wood stove or heavy machinery or remove tank from vehicle | 
+| [Foot crank](https://cdda-guide.nornagon.net/item/foot_crank) (aka pedals) | Disassemble an ergometer (exercise bike) |
+| [0.05 L engine](https://cdda-guide.nornagon.net/vehicle_part/engine_1cyl) | Disassemble a lawn mower or jackhammer |
+| Other small engines | Remove it from another small vehicle |
+| [industrial trash can](https://cdda-guide.nornagon.net/item/trashcan_large) | Remove from a rolling trash can you can find in front of residential houses. |
+| [plastic jerrycan (10 L)](https://cdda-guide.nornagon.net/item/jerrycan) | Deconstruct broken generator or recipe from 4 gallon gugs |
+| [steel jerrycan (20 L)](https://cdda-guide.nornagon.net/item/jerrycan_big) | Disassemble a large fire extinguisher or remove tank from vehicles |
+| [metal tank (60 L)](https://cdda-guide.nornagon.net/item/metal_tank) | Disassemble standing tank, wood stove or heavy machinery or remove tank from vehicle | 
 
 ## Recipes
 
 <details>
 
 <summary>Homewrecker</summary>
-
 
 Skills
 - None
@@ -257,6 +257,8 @@ Components
 - chunk of steel (4)
 - 1 stick OR 1 plank
 
+
+
 Get long strings by [e]xamining windows and [t]ear down the curtains.
 
 </details>
@@ -265,15 +267,14 @@ Get long strings by [e]xamining windows and [t]ear down the curtains.
 
 <summary>Wooden wheel mount</summary>
 
-
 Skills
 - fabrication (4)
 - mechanics (2)
 
 Tools 
-- 1 tool with drilling of 1 or more.
-- 1 tool with hammering of 2 or more.
-- 1 tool with wood sawing of 2 or more.
+- drilling of 1 or more
+- [hammering of 2 or more](https://cdda-guide.nornagon.net/tool_quality/HAMMER)
+- wood sawing of 2 or more
 
 Components
 - nail (12)
@@ -285,7 +286,6 @@ Components
 <details>
 
 <summary>Light wooden frame</summary>
-
 
 Skills
 - none
@@ -300,12 +300,11 @@ Components
 
 <summary>Wooden frame</summary>
 
-
 Skills
 - fabrication (1)
 
 Tools 
-- 1 tool with hammering of 2 or more.
+- tool with [hammering of 2 or more](https://cdda-guide.nornagon.net/tool_quality/HAMMER)
 
 Components
 - nail (20)
@@ -317,13 +316,12 @@ Components
 
 <summary>Foldable wooden frame</summary>
 
-
 Skills
 - fabrication (2)
 
 Tools 
-- 1 tool with hammering of 1 or more.
-- 1 tool with cutting of 2 or more.
+- tool with hammering of 1 or more
+- tool with cutting of 2 or more
 
 Components
 - 5 planks
