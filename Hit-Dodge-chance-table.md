@@ -9,7 +9,7 @@ The dodge chance follows a cumulative normal distribution with the mean being $\
 
 # Dodge chance table
 
-<sub>Dodge \ Attack</sup> | <sup>0</sup> | <sup>1</sup> | <sup>2</sup> | <sup>3</sup> | <sup>4</sup> | <sup>5</sup> | <sup>6</sup> | <sup>7</sup> | <sup>8</sup> | <sup>9 | <sup>10</sup>
+<sup>Dodge \ Attack</sup> | <sup>0</sup> | <sup>1</sup> | <sup>2</sup> | <sup>3</sup> | <sup>4</sup> | <sup>5</sup> | <sup>6</sup> | <sup>7</sup> | <sup>8</sup> | <sup>9 | <sup>10</sup>
 :--: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --:
 <sup>0</sup>| <sup>50.00%</sup> | <sup>34.46%</sup> | <sup>21.19%</sup> | <sup>11.51%</sup> | <sup>5.48%</sup> | <sup>2.28%</sup> | <sup>0.82%</sup> | <sup>0.26%</sup> | <sup>0.07% | <sup>0.02% | <sup>0.00%
 <sup>0.5</sup> | <sup>57.93%</sup> | <sup>42.07%</sup> | <sup>27.43%</sup> | <sup>15.87%</sup> | <sup>8.08%</sup> | <sup>3.59%</sup> | <sup>1.39%</sup> | <sup>0.47%</sup> | <sup>0.13%</sup> | <sup>0.03%</sup> | <sup>0.01%
