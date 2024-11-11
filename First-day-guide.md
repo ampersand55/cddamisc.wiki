@@ -14,7 +14,7 @@
     - [Skills](#skills)
   - [A good and tested build for early game survival and combat](#a-good-and-tested-build-for-early-game-survival-and-combat)
 
-This is for people who's completed the tutorial and have tried playing a few times but have trouble getting through the first couple of days. This is for a standard evacuee/survivor start
+This is for people who's completed the tutorial and have tried playing a few times but have trouble getting through the first couple of days. This is for a standard evacuee/survivor start.
 
 # In the evac shelter
 
@@ -98,12 +98,12 @@ If you are just waiting for your pain to go down, here's some stuff to do while 
 * Safety glasses: Make some from water bottles for eye protection.
 * Light gloves: Make some for warmth.
 * Practice the `health care (beginner)` recipe to get `would care` proficiency.
-* Find a rock in the forest and practice `throwing (beginner)` until you get level 3.
+* Find a rock in the forest and practice `throwing (beginner)` until you get throwing level 3.
 
 If you are seriously damaged you might have to spend the night in the evac shelter. Then follow these steps:
 
 1. Put medical gauze/bandages and antiseptic on your wounds. 
-2. Make a makeshift hammer. 
+2. Make a [makeshift hammer](https://cdda-guide.nornagon.net/item/makeshift_hammer). 
    * Smash the door to the roof of the evac shelter using a stick
    * Smash the solar panel to get chunks of steel.
    * Make a makeshift hammer from short strings and chunk of steel.
