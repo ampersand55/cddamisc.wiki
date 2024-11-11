@@ -1,5 +1,3 @@
-This is for people who's completed the tutorial and have tried playing a few times but have trouble getting through the first couple of days. This is for a standard evacuee/survivor start
-
 - [In the evac shelter](#in-the-evac-shelter)
 - [Approaching a town](#approaching-a-town)
   - [Dealing with specific monsters](#dealing-with-specific-monsters)
@@ -18,6 +16,8 @@ This is for people who's completed the tutorial and have tried playing a few tim
     - [Traits](#traits)
     - [Skills](#skills)
     - [A good and tested build for early game survival and combat](#a-good-and-tested-build-for-early-game-survival-and-combat)
+
+This is for people who's completed the tutorial and have tried playing a few times but have trouble getting through the first couple of days. This is for a standard evacuee/survivor start
 
 # In the evac shelter
 

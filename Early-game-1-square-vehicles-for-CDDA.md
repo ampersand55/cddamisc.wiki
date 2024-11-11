@@ -1,3 +1,49 @@
+- [Wheelbarrow with pedals](#wheelbarrow-with-pedals)
+    - [Requirements](#requirements)
+      - [Skills](#skills)
+      - [Tools](#tools)
+      - [Components](#components)
+      - [Resulting vehicle](#resulting-vehicle)
+- [Unicycle trashcan from front-side of a bike](#unicycle-trashcan-from-front-side-of-a-bike)
+    - [Requirements](#requirements-1)
+      - [Skills](#skills-1)
+      - [Tools](#tools-1)
+      - [Components](#components-1)
+      - [Resulting vehicle](#resulting-vehicle-1)
+- [Wooden unicycle trashcan from scratch](#wooden-unicycle-trashcan-from-scratch)
+    - [Requirements](#requirements-2)
+      - [Skills](#skills-2)
+      - [Tools](#tools-2)
+      - [Components](#components-2)
+      - [Resulting vehicle](#resulting-vehicle-2)
+- [Motorized unicycle trashcan](#motorized-unicycle-trashcan)
+    - [Requirements](#requirements-3)
+      - [Skills](#skills-3)
+      - [Tools](#tools-3)
+      - [Components](#components-3)
+      - [Resulting vehicle:](#resulting-vehicle-3)
+- [Upgrades to consider](#upgrades-to-consider)
+      - [Upgrades you might want to consider for all vehicles:](#upgrades-you-might-want-to-consider-for-all-vehicles)
+      - [Upgrades you might want to consider for vehicles with batteries:](#upgrades-you-might-want-to-consider-for-vehicles-with-batteries)
+      - [Upgrades you might want to consider when you have welding:](#upgrades-you-might-want-to-consider-when-you-have-welding)
+- [How to get items](#how-to-get-items)
+  - [Scavenging](#scavenging)
+  - [Recipes](#recipes)
+      - [Skills](#skills-4)
+      - [Tools](#tools-4)
+      - [Components](#components-4)
+      - [Skills](#skills-5)
+      - [Tools](#tools-5)
+      - [Components](#components-5)
+      - [Skills](#skills-6)
+      - [Components](#components-6)
+      - [Skills](#skills-7)
+      - [Tools](#tools-6)
+      - [Components](#components-7)
+      - [Skills](#skills-8)
+      - [Tools](#tools-7)
+      - [Components](#components-8)
+
 ## Intro
 
 Acquiring a vehicle is one of the first things you should do in Cataclysm: Dark days ahead. It lets you explore the map safely as its faster than zombies and it provides storage space for when you are scavenging. 
@@ -5,19 +51,6 @@ Acquiring a vehicle is one of the first things you should do in Cataclysm: Dark 
 These vehicles are all 1 square and neither require high mechanics skill or advanced materials or tools like welding. As these vehicles are only 1 square, they can be used as shopping carts and be [g]rabbed and pulled into buildings. They are generally to heavy to pulled along on offroad tiles though. 
 
 It's in my opinion generally better to pull along a small vehicle to use as storage to put your items in instead of using a backpack. It provides more storage, doesn't cost encumbrance and provides a means of escaping if you feel like you are about to get overwhelmed. 
-
-## Links
-
-1. [Wheelbarrow with pedals](#wheelbarrow-with-pedals)
-2. [Unicycle trashcan from front-side of a bike](#unicycle-trashcan-from-front-side-of-a-bike)
-3. [Wooden unicycle trashcan from scratch](#wooden-unicycle-trashcan-from-scratch)
-4. [Motorized unicycle trashcan](#motorized-unicycle-trashcan)
-5. [Upgrades to consider](#upgrades-to-consider)
-6. [How to get items](#how-to-get-items)
-   - [Scavenging](#scavenging)
-   - [Recipes](#recipes)
-
----
 
 # Wheelbarrow with pedals
 

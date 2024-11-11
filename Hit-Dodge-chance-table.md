@@ -1,5 +1,7 @@
-1. [Dodge chance table](#dodge-chance-table)
-2. [Modifiers](#modifiers)
+- [Dodge chance table](#dodge-chance-table)
+- [Modifiers](#modifiers)
+  - [Some positive dodge modifiers:](#some-positive-dodge-modifiers)
+  - [Some negative dodge modifiers:](#some-negative-dodge-modifiers)
 
 Dodge is the absolut best defensive stat for melee combat. It's almost never worth it to get above 5-10 encumbrance in the start of the game, the extra dodge is better than most armors. 
 
@@ -45,7 +47,7 @@ The dodge chance follows a cumulative normal distribution with the mean being $\
 
 # Modifiers
 
-## Here are some positive dodge modifiers:
+## Some positive dodge modifiers:
 
 * Dexterity / 2
 * Fast reflexes (+3)
@@ -54,7 +56,7 @@ The dodge chance follows a cumulative normal distribution with the mean being $\
    * Happy
    * Stimulants
 
-## Here are some negative dodge modifiers:
+## Some negative dodge modifiers:
 
 * Not having 100% stamina
 * Being trapped
