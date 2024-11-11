@@ -207,10 +207,15 @@ It should play out about the same as the rest of the guide, with the exception t
   <dt>Profession</dt>
     <dd>Ballroom dancer</dd>
   <dt>Stats</dt>
-    <dd>Strength: 10 (So you can drag heavy furniture around)</dd>
-    <dd>Dexterity: 12</dd>
-    <dd>Intelligence: 8</dd>
-    <dd>Perception: 9 (Gives 1 extra square night vision)</dd>
+    <dd>
+Strength: 10 (So you can drag heavy furniture around)
+
+Dexterity: 12 (asd)
+
+Intelligence: 8
+
+Perception: 9 (Gives 1 extra square night vision)
+   </dd>
   <dt>Traits</dt>
     <dd>Fast reflexes</dd>
   <dt>Skills</dt>
