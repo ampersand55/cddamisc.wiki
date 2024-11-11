@@ -186,7 +186,7 @@ You can often pull mi-gos, triffids, fungals, wasps and other mutated wildlife e
 
 ## Ram them with a vehicle
 
-The vehicle will get damaged, so don't use your only vehicle to ram enemies. This can be a good option if you have a spare APC, Humvee or Road Roller. Typically you want to go about 10 tiles per turn to damage them. 
+The vehicle will get damaged, so don't use your only vehicle to ram enemies. This can be a good option if you have a spare APC, Humvee or Road Roller. At 3 tiles per turn your vehicle will take minimal damage, but the hostiles will too. At 10 tiles per turn you will do good damage to the hostiles, but your vehicle will get damaged too.
 
 ## Lure them away
 
