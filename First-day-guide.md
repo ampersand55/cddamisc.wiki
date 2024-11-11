@@ -153,8 +153,6 @@ In the first round we typically want to find:
     * Bandages, medical gauze or hemostatic powder
 * Some food and drink
 
-
-
 # If you simply want an easier early game
 
 As the game is procedurally generated, you'll inevitable get some starts that are much harder than others. Sometimes restarting with the same settings will get you an easier game by the nature of random variance.
@@ -203,16 +201,18 @@ This starting character relies on very high dodge value for the start and should
 
 It should play out about the same as the rest of the guide, with the exception that it doesn't start with a pocket knife. Try finding a medical scissors in the basement. If you can't find one, make a makeshift knife. As you don't need to kite with this build, you can make a quarterstaff instead of a cudgel, it will be better against high-armor zombies but drain more stamina. 
 
-**Scenario**: Evacuee
-
-**Profession**: Ballroom dancer
-
-**Stats**: 
-* Strength: 10 (So you can drag heavy furniture around)
-* Dexterity: 12
-* Intelligence: 8
-* Perception: 9 (Gives 1 extra square night vision)
-
-**Traits**: Fast reflexes
-
-**Skills**: None
+<dl>
+  <dt>Scenario</dt>
+    <dd>Evacuee</dd>
+  <dt>Profession</dt>
+    <dd>Ballroom dancer</dd>
+  <dt>Stats</dt>
+    <dd>Strength: 10 (So you can drag heavy furniture around)</dd>
+    <dd>Dexterity: 12</dd>
+    <dd>Intelligence: 8</dd>
+    <dd>Perception: 9 (Gives 1 extra square night vision)</dd>
+  <dt>Traits</dt>
+    <dd>Fast reflexes</dd>
+  <dt>Skills</dt>
+    <dd>None</dd>
+</dl>
