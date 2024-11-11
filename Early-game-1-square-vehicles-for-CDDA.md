@@ -13,6 +13,9 @@
 
 ## Intro
 
+Tools Required
+
+- 1 tool with [fine metal sawing](https://cdda-guide.nornagon.net/tool_quality/SAW_M_FINE) of 1 or more.
 Acquiring a vehicle is one of the first things you should do in Cataclysm: Dark days ahead. It lets you explore the map safely as its faster than zombies and it provides storage space for when you are scavenging. 
 
 These vehicles are all 1 square and neither require high mechanics skill or advanced materials or tools like welding. As these vehicles are only 1 square, they can be used as shopping carts and be [g]rabbed and pulled into buildings. They are generally to heavy to pulled along on offroad tiles though. 
@@ -218,7 +221,7 @@ Upgrades you might want to consider when you have welding:
 - damage reduction
   - [shock absorber](https://cdda-guide.nornagon.net/vehicle_part/spring_plate) or [rebar reinforcement](https://cdda-guide.nornagon.net/vehicle_part/rebar_plate)
   - [steel plating](https://cdda-guide.nornagon.net/vehicle_part/plating_steel)
-- weapon
+  - weapon
   - [turret mount](https://cdda-guide.nornagon.net/vehicle_part/turret_mount)
   - [turret control unit](https://cdda-guide.nornagon.net/vehicle_part/controls_turret)
   - mounted weapon
@@ -230,15 +233,15 @@ Upgrades you might want to consider when you have welding:
 
 ## Scavenging
 
-| Item  | How to get |
-| :--- | --- |
-| [Foot crank](https://cdda-guide.nornagon.net/item/foot_crank) (aka pedals) | Disassemble an ergometer (exercise bike) |
-| [0.05 L engine](https://cdda-guide.nornagon.net/vehicle_part/engine_1cyl) | Disassemble a lawn mower or jackhammer |
-| Other small engines | Remove it from another small vehicle |
-| [industrial trash can](https://cdda-guide.nornagon.net/item/trashcan_large) | Remove from a rolling trash can you can find in front of residential houses. |
-| [plastic jerrycan (10 L)](https://cdda-guide.nornagon.net/item/jerrycan) | Deconstruct broken generator or recipe from 4 gallon gugs |
-| [steel jerrycan (20 L)](https://cdda-guide.nornagon.net/item/jerrycan_big) | Disassemble a large fire extinguisher or remove tank from vehicles |
-| [metal tank (60 L)](https://cdda-guide.nornagon.net/item/metal_tank) | Disassemble standing tank, wood stove or heavy machinery or remove tank from vehicle | 
+| Item                                                                        | How to get                                                                           |
+| :-------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
+| [Foot crank](https://cdda-guide.nornagon.net/item/foot_crank) (aka pedals)  | Disassemble an ergometer (exercise bike)                                             |
+| [0.05 L engine](https://cdda-guide.nornagon.net/vehicle_part/engine_1cyl)   | Disassemble a lawn mower or jackhammer                                               |
+| Other small engines                                                         | Remove it from another small vehicle                                                 |
+| [industrial trash can](https://cdda-guide.nornagon.net/item/trashcan_large) | Remove from a rolling trash can you can find in front of residential houses.         |
+| [plastic jerrycan (10 L)](https://cdda-guide.nornagon.net/item/jerrycan)    | Deconstruct broken generator or recipe from 4 gallon gugs                            |
+| [steel jerrycan (20 L)](https://cdda-guide.nornagon.net/item/jerrycan_big)  | Disassemble a large fire extinguisher or remove tank from vehicles                   |
+| [metal tank (60 L)](https://cdda-guide.nornagon.net/item/metal_tank)        | Disassemble standing tank, wood stove or heavy machinery or remove tank from vehicle |
 
 ## Recipes
 
@@ -253,11 +256,10 @@ Tools
 - None
 
 Components
-- 8 long strings OR 8 long cordage pieces OR 8 long leather laces OR 48 short strings OR 48 short cordage pieces OR 48 short leather laces OR thread (2400) OR sinew (2400) OR plant fiber (2400) OR yarn (2400) OR heavy duty thread (2400) OR Nomex thread (4800) OR Kevlar thread (4800)
-- chunk of steel (4)
-- 1 stick OR 1 plank
 
-
+- 8 [long strings](https://cdda-guide.nornagon.net/item/string_36) OR 8 [long cordage pieces](https://cdda-guide.nornagon.net/item/cordage_36) OR 8 [long leather laces](https://cdda-guide.nornagon.net/item/cordage_36_leather) OR 48 [short strings](https://cdda-guide.nornagon.net/item/string_6) OR 48 [short cordage pieces](https://cdda-guide.nornagon.net/item/cordage_6) OR 48 [short leather laces](https://cdda-guide.nornagon.net/item/cordage_6_leather) OR [thread](https://cdda-guide.nornagon.net/item/thread) (2400) OR [sinew](https://cdda-guide.nornagon.net/item/sinew) (2400) OR [plant fiber](https://cdda-guide.nornagon.net/item/plant_fibre) (2400) OR [yarn](https://cdda-guide.nornagon.net/item/yarn) (2400) OR [heavy duty thread](https://cdda-guide.nornagon.net/item/thread_canvas) (2400) OR [Nomex thread](https://cdda-guide.nornagon.net/item/thread_nomex) (4800) OR [Kevlar thread](https://cdda-guide.nornagon.net/item/thread_kevlar) (4800)
+- [chunk of steel](https://cdda-guide.nornagon.net/item/steel_chunk) (4)
+- 1 [stick](https://cdda-guide.nornagon.net/item/stick) OR 1 [plank](https://cdda-guide.nornagon.net/item/2x4)
 
 Get long strings by [e]xamining windows and [t]ear down the curtains.
 
@@ -272,9 +274,9 @@ Skills
 - mechanics (2)
 
 Tools 
-- drilling of 1 or more
+- [drilling of 1 or more](https://cdda-guide.nornagon.net/tool_quality/DRILL)
 - [hammering of 2 or more](https://cdda-guide.nornagon.net/tool_quality/HAMMER)
-- wood sawing of 2 or more
+- [wood sawing of 2 or more](https://cdda-guide.nornagon.net/tool_quality/SAW_W)
 
 Components
 - nail (12)
@@ -291,8 +293,8 @@ Skills
 - none
 
 Components
-- 1 short rope OR 1 short vine OR 1 short cordage rope OR 1 seat belt
-- 1 light wooden frame
+- 1 [short rope](https://cdda-guide.nornagon.net/item/rope_6) OR 1 [short vine](https://cdda-guide.nornagon.net/item/vine_6) OR 1 [short cordage rope](https://cdda-guide.nornagon.net/item/rope_makeshift_6) OR 1 [seat belt](https://cdda-guide.nornagon.net/item/seatbelt)
+- 1 [light wooden frame](https://cdda-guide.nornagon.net/item/frame_wood_light)
 
 </details>
 
@@ -304,11 +306,11 @@ Skills
 - fabrication (1)
 
 Tools 
-- tool with [hammering of 2 or more](https://cdda-guide.nornagon.net/tool_quality/HAMMER)
+- [hammering of 2 or more](https://cdda-guide.nornagon.net/tool_quality/HAMMER)
 
 Components
-- nail (20)
-- 1 wooden frame
+- [nail](https://cdda-guide.nornagon.net/item/nail) (20)
+- 1 [wooden frame](https://cdda-guide.nornagon.net/item/frame_wood)
 
 </details>
 
@@ -320,12 +322,12 @@ Skills
 - fabrication (2)
 
 Tools 
-- tool with hammering of 1 or more
-- tool with cutting of 2 or more
+- [hammering of 1 or more](https://cdda-guide.nornagon.net/tool_quality/HAMMER)
+- [cutting of 2 or more](https://cdda-guide.nornagon.net/tool_quality/CUT)
 
 Components
-- 5 planks
-- 2 sticks
-- nail (20)
+- 5 [planks](https://cdda-guide.nornagon.net/item/2x4)
+- 2 [sticks](https://cdda-guide.nornagon.net/item/stick)
+- [nail](https://cdda-guide.nornagon.net/item/nail) (20)
 
 </details>
