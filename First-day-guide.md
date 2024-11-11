@@ -210,12 +210,9 @@ It should play out about the same as the rest of the guide, with the exception t
     <dd>
 Strength: 10 (So you can drag heavy furniture around)
 
-Dexterity: 12 (asd)
-
-Intelligence: 8
-
-Perception: 9 (Gives 1 extra square night vision)
-   </dd>
+Dexterity: 12 (asd)<br>
+Intelligence: 8 <br>
+Perception: 9 (Gives 1 extra square night vision)</dd>
   <dt>Traits</dt>
     <dd>Fast reflexes</dd>
   <dt>Skills</dt>
