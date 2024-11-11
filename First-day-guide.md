@@ -6,12 +6,13 @@
     - [Non-zombies](#non-zombies)
 - [If you need to abort](#if-you-need-to-abort)
   - [Making food](#making-food)
-- [The goal is to reach any building in the nearest town safely and set it on fire.](#the-goal-is-to-reach-any-building-in-the-nearest-town-safely-and-set-it-on-fire)
+- [The goal is to reach any building in the nearest town safely and set it on fire](#the-goal-is-to-reach-any-building-in-the-nearest-town-safely-and-set-it-on-fire)
   - [Your first base](#your-first-base)
 - [If you simply want an easier early game](#if-you-simply-want-an-easier-early-game)
   - [Full moon first nights](#full-moon-first-nights)
   - [Making a more powerful starting character](#making-a-more-powerful-starting-character)
   - [A good and tested build for early game survival and combat](#a-good-and-tested-build-for-early-game-survival-and-combat)
+
 
 This is for people who's completed the tutorial and have tried playing a few times but have trouble getting through the first couple of days. This is for a standard evacuee/survivor start.
 
@@ -72,7 +73,7 @@ Best is to run out of their sight range, and make sure you can hit them as soon 
 
 Faster than you so they can't be kited on open ground. Using terrain is crucial.
 
-Monsters include zombie runners, zombie dogs.
+Monsters include [zombie runner](https://cdda-guide.nornagon.net/monster/mon_zombie_runner), [zombie dog](https://cdda-guide.nornagon.net/monster/mon_zombie_dog), [Z-9](https://cdda-guide.nornagon.net/monster/mon_dog_zombie_cop).
 
 ### Slow, high armor hostiles
 
@@ -82,7 +83,7 @@ As they are quite slow, you can often just lure them into a forest and lose them
 
 If you do have to kill one at the start, you might want to make a higher damage weapon like a quarterstaff to deal with them, or set some shrubs or bushes on fire and lure the hostiles into them.
 
-Monsters include zombie soldiers, feral cops, zombie cops.
+Monsters include [zombie soldier](https://cdda-guide.nornagon.net/monster/mon_zombie_soldier), [feral cop](https://cdda-guide.nornagon.net/monster/mon_feral_cop), [zombie cop](https://cdda-guide.nornagon.net/monster/mon_zombie_cop), [SWAT zombie](https://cdda-guide.nornagon.net/monster/mon_zombie_swat)
 
 ### Non-zombies 
 
@@ -106,14 +107,14 @@ If you are seriously damaged you might have to spend the night in the evac shelt
    * Smash the door to the roof of the evac shelter using a stick
    * Smash the solar panel to get chunks of steel.
    * Make a makeshift hammer from short strings and chunk of steel.
-3. Make a makeshift bed using the `[*]construction menu`. Place it in front of an intact window so you can close the curtains when you sleep. Put some emergency blankets on the bed to use them for warmth when you sleep. Keep the doors closed and all window curtains you can closed  while you sleep.
+3. Make a [makeshift bed](https://cdda-guide.nornagon.net/furniture/f_makeshift_bed) using the `[*]construction menu`. Place it in front of an intact window so you can close the curtains when you sleep. Put some emergency blankets on the bed to use them for warmth when you sleep. Keep the doors closed and all window curtains you can closed  while you sleep.
 
 ## Making food
 
 If you run out of food or water you might need to forage. 
 
 * Brazier for containing fires and cooking.
-    * If you have utility shelves in the basement, open the `[*]construction menu` and deconstruct a utility shelf to get pipes, otherwise `[s]mash` some lockers. Then make a `makeshift crowbar` from a pipe.
+    * If you have utility shelves in the basement, open the `[*]construction menu` and deconstruct a utility shelf to get pipes, otherwise `[s]mash` some lockers. Then make a [makeshift crowbar](https://cdda-guide.nornagon.net/item/makeshift_crowbar) from a pipe.
     * Make a screwdriver.
     * Now you can `[*]deconstruct` a locker to get sheet metal.
     * Make two braziers from sheet metal.
@@ -124,13 +125,15 @@ If you run out of food or water you might need to forage.
 
 Note that forests can be dangerous, and you should ideally only forage the outskirts of forests in the day time.
 
-# The goal is to reach any building in the nearest town safely and set it on fire. 
+# The goal is to reach any building in the nearest town safely and set it on fire
 
 Setting fire to 2-3 adjacent wooden squares usually ensures that the fire spreads quickly. When you set a building on fire, all hostiles will be attracted to the sound of it collapsing and suicide into it as long as you're not in their sight range. Then try to lure other enemies into the burning building by pulling them near it and then disappear out of their line of sight. 
 
 ## Your first base
 
 When zombies within a couple of blocks are cleared, look for a building that's on the outskirts of town to set up camp. If possible with access to water, a fireplace and a bed. 
+
+For faster crafting, you can `[*]deconstruct` a [workbench](https://cdda-guide.nornagon.net/furniture/f_workbench) and bring it to your base.
 
 Then `[g]rab` a rolling trash can, and start scavenging. 
 
@@ -175,7 +178,7 @@ With a more powerful starting character you can often engage enemies in melee st
 <dl>
   <dt>Profession</dt>
     <dd>
-Starting as a*gym teacher, baseball player, lumberjack or fire fighter will start you with a good melee weapon and decent offensive combat skills. </dd>
+Starting as a gym teacher, baseball player, lumberjack or fire fighter will start you with a good melee weapon and decent offensive combat skills. </dd>
   <dt>Stats</dt>
 <dd>
 
@@ -201,9 +204,9 @@ Starting as a*gym teacher, baseball player, lumberjack or fire fighter will star
 
 ## A good and tested build for early game survival and combat
 
-This starting character relies on very high dodge value for the start and should be able to beat most zombies 1 vs 1 without even getting hit. You get +3 dodge from profession Ballroom dancer, +6 from dexterity, +3 from fast reflexes to a total of 12, which should give you 99%+ dodge chance against all starting zombies, see [this dodge table](Hit-Dodge-chance-table)
+This starting character relies on very high dodge value for the start and should be able to beat most zombies 1 vs 1 without even getting hit. You get +3 dodge from profession Ballroom dancer, +6 from dexterity, +3 from fast reflexes to a total of 12, which should give you 99%+ dodge chance against all starting zombies, see [[Hit and dodge chance table]] 
 
-It should play out about the same as the rest of the guide, with the exception that it doesn't start with a pocket knife. Try finding a medical scissors in the basement. If you can't find one, make a makeshift knife. As you don't need to kite with this build, you can make a quarterstaff instead of a cudgel, it will be better against high-armor zombies but drain more stamina. 
+It should play out about the same as the rest of the guide, with the exception that it doesn't start with a pocket knife. Try finding a medical scissors in the basement. If you can't find one, make a [makeshift knife](https://cdda-guide.nornagon.net/item/makeshift_knife). As you don't need to kite with this build, you can make a quarterstaff instead of a cudgel, it will be better against high-armor zombies but drain more stamina. 
 
 <dl>
   <dt>Scenario</dt>
