@@ -34,7 +34,7 @@
 * You are grabbed. You almost always want to break the grab first. 
 * Enemies stronger than you. Avoid mi-gos and mutated insects the first day. 
 
-Generally try to maximize your dodge chance. See [dodge chance modifiers](Hit-Dodge-chance-table#modifiers) for what affects dodge chance.
+Generally try to maximize your dodge chance. See [[Hit and dodge chance table]] for what affects dodge chance.
 
 # Combat tactics
 
