@@ -268,3 +268,56 @@ bullwhip | 3 cut | 3 | 155 | 1.935 | 1 |  
 kris fake | 1 stab | 1 | 86 | 1.163 | 2 | WBLOCK_1
 foam rubber bat | 1 bash | 1 | 105 | 0.952 | 1 |  
 bionic claws | 8 bash + 16 stab | 24 |   |   | 1 |  
+
+# Techniques
+
+<dl>
+  <dt>BRUTAL</dt>
+    <dd>
+Brutal Strike: Stun 1 turn, knockback 1 tile, crit only, min 2 melee
+
+Only works on a *non-stunned mundane* target of *similar or smaller* size, may fail on enemies grabbing you</dd>
+  <dt>DEF_DISARM</dt>
+    <dd>
+
+Disarm: Unwield target's weapon, min 4 melee</dd>
+  <dt>IMPALE</dt>
+    <dd>
+
+Impaling Strike: Attack target and another one behind it, crit only, min 4 melee</dd>
+  <dt>PRECISE</dt>
+    <dd>
+Precise Strike: Stun 2 turns, crit only, min 3 melee
+    
+Only works on a *non-stunned humanoid* target of *similar or smaller* size</dd>  
+  <dt>RAPID</dt>
+    <dd>
+
+Rapid Strike: 50% moves, 66% damage, min 2 melee</dd>
+  <dt>SWEEP</dt>
+    <dd>
+Sweep Attack: Down 2 turns, min 3 melee
+
+Only works on a *non-stunned humanoid* target of *similar or smaller* size incapable of flight
+    </dd>
+  <dt>SPIN</dt>
+    <dd>
+
+Spinning Strike: Attack adjacent enemies, crit only, min 4 melee</dd>
+  <dt>WBLOCK_1</dt>
+    <dd>
+
+Block: Medium blocking ability</dd>
+  <dt>WBLOCK_2</dt>
+    <dd>
+
+Parry: High blocking ability</dd>
+  <dt>WBLOCK_3</dt>
+    <dd>
+
+Shield: Very high blocking ability</dd>
+  <dt>WIDE</dt>
+    <dd>
+
+Wide Strike: Attack in a wide arc, crit only, min 3 melee</dd>
+</dl>
