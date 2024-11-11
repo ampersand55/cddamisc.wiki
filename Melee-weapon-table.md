@@ -776,6 +776,9 @@ fencing foil | 1 |   | 2 | 3 | 93 | 3.2 | 2 | PRECISE RAPID WBLOCK_2
 bullwhip |   | 3 |   | 3 | 155 | 1.9 | 1 |  
 kris fake |   |   | 1 | 1 | 86 | 1.2 | 2 | WBLOCK_1
 
+> [!NOTE]
+> This is just the base dps calculated with 100 * total damage / by moves. Actual dps varies with hit chance, damage type and techniques. 
+
 # Techniques
 
 <dl>
@@ -828,3 +831,4 @@ Shield: Very high blocking ability</dd>
 
 Wide Strike: Attack in a wide arc, crit only, min 3 melee</dd>
 </dl>
+
