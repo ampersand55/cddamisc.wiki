@@ -11,11 +11,8 @@
 - [If you simply want an easier early game](#if-you-simply-want-an-easier-early-game)
   - [Full moon first nights](#full-moon-first-nights)
   - [Making a more powerful starting character](#making-a-more-powerful-starting-character)
-    - [Profession](#profession)
-    - [Stats](#stats)
-    - [Traits](#traits)
     - [Skills](#skills)
-    - [A good and tested build for early game survival and combat](#a-good-and-tested-build-for-early-game-survival-and-combat)
+  - [A good and tested build for early game survival and combat](#a-good-and-tested-build-for-early-game-survival-and-combat)
 
 This is for people who's completed the tutorial and have tried playing a few times but have trouble getting through the first couple of days. This is for a standard evacuee/survivor start
 
@@ -176,15 +173,15 @@ You get a similar advantage by selecting the trait `Night Vision` at character c
 
 With a more powerful starting character you can often engage enemies in melee straight on without resorting to kiting. 
 
-### Profession
+**Profession**
 
 Starting as a gym teacher, baseball player, lumberjack or fire fighter will start you with a good melee weapon and decent offensive combat skills. 
 
-### Stats
+**Stats**
 
 Dexterity is generally the best stat whatever your play style is, followed by strength. The extra bash damage from strength really helps at the start.
 
-### Traits
+**Traits**
 
 Some good traits for early-game survivability are:
 
@@ -200,7 +197,7 @@ Some good traits for early-game survivability are:
 
 Bashing weapons and dodge are the best skills for the play style in this guide.
 
-### A good and tested build for early game survival and combat
+## A good and tested build for early game survival and combat
 
 This starting character relies on very high dodge value for the start and should be able to beat most zombies 1 vs 1 without even getting hit. You get +3 dodge from profession Ballroom dancer, +6 from dexterity, +3 from fast reflexes to a total of 12, which should give you 99%+ dodge chance against all starting zombies, see [this dodge table](Hit-Dodge-chance-table)
 

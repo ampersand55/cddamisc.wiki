@@ -1,48 +1,15 @@
 - [Wheelbarrow with pedals](#wheelbarrow-with-pedals)
     - [Requirements](#requirements)
-      - [Skills](#skills)
-      - [Tools](#tools)
-      - [Components](#components)
-      - [Resulting vehicle](#resulting-vehicle)
 - [Unicycle trashcan from front-side of a bike](#unicycle-trashcan-from-front-side-of-a-bike)
     - [Requirements](#requirements-1)
-      - [Skills](#skills-1)
-      - [Tools](#tools-1)
-      - [Components](#components-1)
-      - [Resulting vehicle](#resulting-vehicle-1)
 - [Wooden unicycle trashcan from scratch](#wooden-unicycle-trashcan-from-scratch)
     - [Requirements](#requirements-2)
-      - [Skills](#skills-2)
-      - [Tools](#tools-2)
-      - [Components](#components-2)
-      - [Resulting vehicle](#resulting-vehicle-2)
 - [Motorized unicycle trashcan](#motorized-unicycle-trashcan)
     - [Requirements](#requirements-3)
-      - [Skills](#skills-3)
-      - [Tools](#tools-3)
-      - [Components](#components-3)
-      - [Resulting vehicle:](#resulting-vehicle-3)
 - [Upgrades to consider](#upgrades-to-consider)
-      - [Upgrades you might want to consider for all vehicles:](#upgrades-you-might-want-to-consider-for-all-vehicles)
-      - [Upgrades you might want to consider for vehicles with batteries:](#upgrades-you-might-want-to-consider-for-vehicles-with-batteries)
-      - [Upgrades you might want to consider when you have welding:](#upgrades-you-might-want-to-consider-when-you-have-welding)
 - [How to get items](#how-to-get-items)
   - [Scavenging](#scavenging)
   - [Recipes](#recipes)
-      - [Skills](#skills-4)
-      - [Tools](#tools-4)
-      - [Components](#components-4)
-      - [Skills](#skills-5)
-      - [Tools](#tools-5)
-      - [Components](#components-5)
-      - [Skills](#skills-6)
-      - [Components](#components-6)
-      - [Skills](#skills-7)
-      - [Tools](#tools-6)
-      - [Components](#components-7)
-      - [Skills](#skills-8)
-      - [Tools](#tools-7)
-      - [Components](#components-8)
 
 ## Intro
 
@@ -58,14 +25,17 @@ Easy to make if you find a wheelbarrow. It's smaller, faster and has more storag
 
 ### Requirements
 
-#### Skills
+Skills
 - none
-#### Tools
+
+Tools
 - 1 tool with bolt turning of 2 or more.
-#### Components
+
+Components
 - wheelbarrow
 - 1 foot crank
-#### Resulting vehicle
+
+Resulting vehicle
 ```
 [handle]
 light wheel mount
@@ -87,18 +57,22 @@ Switch 8" the wheelbarrow wheel for a unicycle wheel for slightly better road pe
 Easy to make if you find a somewhat intact bike. Faster than a regular bicycle. 
 
 ### Requirements
-#### Skills
+
+Skills
 - Fabrication (1)
-#### Tools
+
+Tools
 - 1 tool with bolt turning of 2 or more.
 - 1 tool with hammering of 2 or more.
 - 1 tool with screw driving of 1 or more.
-#### Components
+
+Components
 - bicycle or motorcycle
 - foot crank
 - 27" bicycle wheel
 - industrial trash can
-#### Resulting vehicle
+
+Resulting vehicle
 ```
     [extra light frame]
     -light wheel mount (steerable)
@@ -129,19 +103,23 @@ First remove the wheel, then reinstall it as a 27" unicycle wheel. Then install 
 When you just can't find a decent base vehicle for the other methods. Requires a 27" bicycle wheel or a wheelbarrow wheel.
 
 ### Requirements
-#### Skills
+
+Skills
 - Fabrication (1) (4 for Wooden wheel mount)
 - Mechanics (2)
-#### Tools
+
+Tools
 - 1 tool with bolt turning of 2 or more.
 - 1 tool with hammering of 2 or more.
-#### Components
+
+Components
 - wooden frame (for structural frame)
 - wooden frame (for wooden aisle)
 - wooden wheel mount
 - foot crank
 - 27" bicycle wheel
-#### Resulting vehicle
+
+Resulting vehicle
 ```
     [wooden frame]
     -wooden wheel mount (steerable)
@@ -159,21 +137,25 @@ Replace the wooden aisle for an industrial trash can if/when you can for more st
 This is a great vehicle you use all the way to the end game. It can be attached on a bike rack on your mobile base.
 
 ### Requirements
-#### Skills
+
+Skills
 - Fabrication (1) (4 for Wooden wheel mount)
 - Mechanics (2)
-#### Tools
+
+Tools
 - 1 tool with bolt turning of 2 or more.
 - 1 tool with hammering of 2 or more.
 - 1 tool with drilling 1 or more.
-#### Components
+
+Components
 - any vehicle with vehicle controls
 - wooden wheel mount 
 - jerry can or 60l tank
 - small engine
 - 27" bicycle wheel
 - industrial trash can
-#### Resulting vehicle:
+
+Resulting vehicle:
 ```
     [any type of frame]
     -wooden wheel mount (steerable)
@@ -210,14 +192,16 @@ Resulting vehicle:
 
 # Upgrades to consider
 
-#### Upgrades you might want to consider for all vehicles:
+
+Upgrades you might want to consider for all vehicles:
 - cloth roof to protect from rain and glare.
 - truck horn to lure zombies. 
 - bike rack to turn it into a 2 square vehicle. Either for extra storage or a boom crane.
 - seat belt or 5 point harness if you crash.
 - cargo lock so npcs can't steal your stuff.
 
-#### Upgrades you might want to consider for vehicles with batteries:
+
+Upgrades you might want to consider for vehicles with batteries:
 - dashboard for controlling electronics
 - headlights or flood light for seeing at night
 - stereo for mood bonus
@@ -227,7 +211,8 @@ Resulting vehicle:
 - storage battery
 - solar panel 
 
-#### Upgrades you might want to consider when you have welding:
+
+Upgrades you might want to consider when you have welding:
 - switch the industrial trash can with a cargo space for more storage
 - muffler to be quieter
 - damage reduction
@@ -260,11 +245,14 @@ Resulting vehicle:
 
 <summary>Homewrecker</summary>
 
-#### Skills
+
+Skills
 - None
-#### Tools 
+
+Tools 
 - None
-#### Components
+
+Components
 - 8 long strings OR 8 long cordage pieces OR 8 long leather laces OR 48 short strings OR 48 short cordage pieces OR 48 short leather laces OR thread (2400) OR sinew (2400) OR plant fiber (2400) OR yarn (2400) OR heavy duty thread (2400) OR Nomex thread (4800) OR Kevlar thread (4800)
 - chunk of steel (4)
 - 1 stick OR 1 plank
@@ -277,14 +265,17 @@ Get long strings by [e]xamining windows and [t]ear down the curtains.
 
 <summary>Wooden wheel mount</summary>
 
-#### Skills
+
+Skills
 - fabrication (4)
 - mechanics (2)
-#### Tools 
+
+Tools 
 - 1 tool with drilling of 1 or more.
 - 1 tool with hammering of 2 or more.
 - 1 tool with wood sawing of 2 or more.
-#### Components
+
+Components
 - nail (12)
 - 2 planks
 - 1 steel wire OR 1 medium steel wire OR 1 high steel wire OR 1 hardened steel wire OR 1 tempered steel wire
@@ -295,9 +286,11 @@ Get long strings by [e]xamining windows and [t]ear down the curtains.
 
 <summary>Light wooden frame</summary>
 
-#### Skills
+
+Skills
 - none
-#### Components
+
+Components
 - 1 short rope OR 1 short vine OR 1 short cordage rope OR 1 seat belt
 - 1 light wooden frame
 
@@ -307,11 +300,14 @@ Get long strings by [e]xamining windows and [t]ear down the curtains.
 
 <summary>Wooden frame</summary>
 
-#### Skills
+
+Skills
 - fabrication (1)
-#### Tools 
+
+Tools 
 - 1 tool with hammering of 2 or more.
-#### Components
+
+Components
 - nail (20)
 - 1 wooden frame
 
@@ -321,12 +317,15 @@ Get long strings by [e]xamining windows and [t]ear down the curtains.
 
 <summary>Foldable wooden frame</summary>
 
-#### Skills
+
+Skills
 - fabrication (2)
-#### Tools 
+
+Tools 
 - 1 tool with hammering of 1 or more.
 - 1 tool with cutting of 2 or more.
-#### Components
+
+Components
 - 5 planks
 - 2 sticks
 - nail (20)
