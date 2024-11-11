@@ -11,7 +11,6 @@
 - [If you simply want an easier early game](#if-you-simply-want-an-easier-early-game)
   - [Full moon first nights](#full-moon-first-nights)
   - [Making a more powerful starting character](#making-a-more-powerful-starting-character)
-    - [Skills](#skills)
   - [A good and tested build for early game survival and combat](#a-good-and-tested-build-for-early-game-survival-and-combat)
 
 This is for people who's completed the tutorial and have tried playing a few times but have trouble getting through the first couple of days. This is for a standard evacuee/survivor start.
@@ -137,21 +136,23 @@ Then `[g]rab` a rolling trash can, and start scavenging.
 
 In the first round we typically want to find:
 
-* Tools
-    * Hammer
-    * Screwdriver
-    * Lighter
-    * Candle
-    * Flashlight
-    * X-Acto knife
-    * Wood saw or bow saw
-    * Adjustable wrench
-    * Hacksaw
-    * Cordless drill or power drill
-* Medicine
-    * Antiseptic or hydrogen peroxide
-    * Bandages, medical gauze or hemostatic powder
-* Some food and drink
+Tools
+  * Hammer
+  * Screwdriver
+  * Lighter
+  * Candle
+  * Flashlight
+  * X-Acto knife
+  * Wood saw or bow saw
+  * Adjustable wrench
+  * Hacksaw
+  * Cordless drill or power drill
+
+Medicine
+  * Antiseptic or hydrogen peroxide
+  * Bandages, medical gauze or hemostatic powder
+
+Some food and drink
 
 # If you simply want an easier early game
 
@@ -171,17 +172,20 @@ You get a similar advantage by selecting the trait `Night Vision` at character c
 
 With a more powerful starting character you can often engage enemies in melee straight on without resorting to kiting. 
 
-**Profession**
+<dl>
+  <dt>Profession</dt>
+    <dd>
+Starting as a*gym teacher, baseball player, lumberjack or fire fighter will start you with a good melee weapon and decent offensive combat skills. </dd>
+  <dt>Stats</dt>
+<dd>
 
-Starting as a gym teacher, baseball player, lumberjack or fire fighter will start you with a good melee weapon and decent offensive combat skills. 
-
-**Stats**
-
-Dexterity is generally the best stat whatever your play style is, followed by strength. The extra bash damage from strength really helps at the start.
-
-**Traits**
-
-Some good traits for early-game survivability are:
+**Dexterity** is generally the best stat whatever your play style is, followed by strength. The extra bash damage from strength really helps at the start.<br>
+**Strength** is the next bost stat for early game melee as we will be doing bash damage. Having at least 10 is nice so you can drag furniture such as beds.<br>
+**Perception** 9 gives you 1 extra square night vision, which is nice.<br>
+**Intelligence** help with crafting and reading speed and does very little for early game survivability.
+</dd>
+  <dt>Traits</dt>
+    <dd>Some good traits for early-game survivability are:
 
 **Fast reflexes** will give you a permanent +3 dodge. If you combine that with high dexterity you'll be extremely hard to hit in close combat, assuming you're unencumbered. Insanely good at any stage of the game for a melee character.
 
@@ -189,11 +193,11 @@ Some good traits for early-game survivability are:
 
 **Fleet-footed** gives you 15% faster movement speed on even ground. With this you can out-walk zombie dogs and zombie runners assuming no negative status effects.
 
-**Indefatigable**, as running low or out of stamina is the most common cause of most deaths in the game.
-
-### Skills
-
-Bashing weapons and dodge are the best skills for the play style in this guide.
+**Indefatigable**, as running low or out of stamina is the most common cause of most deaths in the game.</dd>
+  <dt>Skills</dt>
+    <dd>Bashing weapons and dodge are the best skills for the play style in this guide.
+</dd>
+</dl>
 
 ## A good and tested build for early game survival and combat
 
@@ -208,11 +212,10 @@ It should play out about the same as the rest of the guide, with the exception t
     <dd>Ballroom dancer</dd>
   <dt>Stats</dt>
     <dd>
-Strength: 10 (So you can drag heavy furniture around)
-
-Dexterity: 12 (asd)<br>
-Intelligence: 8 <br>
-Perception: 9 (Gives 1 extra square night vision)</dd>
+    Strength: 10<br>
+    Dexterity: 12<br>
+    Intelligence: 8 <br>
+    Perception: 9</dd>
   <dt>Traits</dt>
     <dd>Fast reflexes</dd>
   <dt>Skills</dt>
