@@ -29,11 +29,32 @@ This is for people who's completed the tutorial and have tried playing a few tim
 8. Look and see if the shelter has a `large plastic sheet`. If so, deploy it near the computer and use it as your crafting station.
 9. `[w]`ield the stick from the window and `[s]mash` a cupboard or some benches to get planks.
 10. Make needle then do the `carving` recipe to get to fabrication level 2.
-11. Disassemble a sheet to get cotton sheets, cut up a cotton sheet to get cotton patches. 
-12. Disassemble the long string from the window to get short string.
-13. Disassemble one short string from the window to get thread.
+11. `[b]disassemble` a sheet to get cotton sheets, cut up a cotton sheet to get cotton patches. 
+12. `[b]disassemble` the long string from the window to get short string.
+13. `[b]disassemble` one short string from the window to get thread.
 14. Make hand wraps and headscarf and equip them for cold protection. This should get you to tailoring level 1.
-15. Make a cudgel and wield it.
+15. Make a weapon and wield it. There are two weapons I recommend:
+    1. [Cudgel](https://cdda-guide.nornagon.net/item/cudgel)
+       * Faster and easier to make.
+       * Slightly more damage per second.
+       * Much more damage per stamina, which is important as you often run out of stamina against harder monsters in the beginning.
+       * Faster attack speed.
+    2. [Fire-hardened wooden spear](https://cdda-guide.nornagon.net/item/spear_wood)
+       * Slower and harder to make. 
+          * Level up to survival 1 by pressing `?` to open the keybind menu and bind `toggle auto foraging` to a key. I have it on `F2`. Set it to `everything` and just run through the outskirts of the forest until you level up your skill.
+          * `[s]mash` a young tree to get [long stick](https://cdda-guide.nornagon.net/item/stick_long).
+          * set a bush or tree on fire and craft the spear.
+          * If you don't have a forest nearby or the tools to set something in fire, you can make a [regular wooden spear](https://cdda-guide.nornagon.net/item/spear_wood_simple), it takes a lot longer though.
+        * Has a reach attack which makes it slightly easier to kite hostiles on open ground and enables some [[Combat tactics]] where you can attack hostiles from higher ground or from behind fences.
+        * Does a different type of damage that's better against some zombies, like [fat zombie](https://cdda-guide.nornagon.net/monster/mon_zombie_fat).
+    3. Some other weapons that can be made from the evac shelter are:
+        * [quarterstaff](https://cdda-guide.nornagon.net/item/q_staff)
+        * [copper knife](https://cdda-guide.nornagon.net/item/copper_knife)
+          * Get a chunk of copper by smashing a sink in the basement, and then `[b]disassemble` the copper tubing.
+        * [atlatl](https://cdda-guide.nornagon.net/item/atlatl) 
+          * Find a rock or sharp rock in the forest and do the practice recipe `throwing (beginner)` until you get level 3.
+          * `[b]disassemble` the trash can to get plastic chunks for [wooden atlatl spear](https://cdda-guide.nornagon.net/item/wood_atlatl_spear). You make 2 spears per recipe, it takes about 3 throws to kill a zombie. I recommend crafting the recipe 4 times for a total of 8 atlatl spears. You can generally loot the spears from the corpses, but sometimes they break. 
+          * To store the atlatl spears you'll need to find a rope or uninstall a seatbelt from a vehicle.
 16. Make sure you aren't over-encumbered, then go to the forest and find some birches,  `[e]xamine` them to pick birch bark until you have 5. Then make a straw hat and wear it for glare protection.
 17. You look some useful items and drop the rest:
     * 2 bottles of water.
@@ -99,6 +120,7 @@ If you are just waiting for your pain to go down, here's some stuff to do while 
 * Light gloves: Make some for warmth.
 * Practice the `health care (beginner)` recipe to get `would care` proficiency.
 * Find a rock in the forest and practice `throwing (beginner)` until you get throwing level 3.
+* If you started with a cudge, make a fire
 
 If you are seriously damaged you might have to spend the night in the evac shelter. Then follow these steps:
 

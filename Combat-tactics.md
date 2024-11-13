@@ -3,6 +3,7 @@
 - [Combat tactics](#combat-tactics)
   - [Pulling](#pulling)
   - [Kiting](#kiting)
+  - [Reach attacks from a safe position](#reach-attacks-from-a-safe-position)
 - [Using terrain and move cost mechanics](#using-terrain-and-move-cost-mechanics)
   - [Calculate move cost for moving](#calculate-move-cost-for-moving)
     - [Move cost modifiers](#move-cost-modifiers)
@@ -53,6 +54,8 @@ If you have a fast attack speed weapon (<90 movecost) you can do kite most hosti
 Some flying quick enemies, such as wasps, manhacks and flesh raptors, can't be kited.
 
 Some quick enemies such as runners, dogs and mi-gos can be kited using the terrain.
+
+## Reach attacks from a safe position
 
 # Using terrain and move cost mechanics
 
