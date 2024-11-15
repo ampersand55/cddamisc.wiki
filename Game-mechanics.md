@@ -166,7 +166,7 @@ $$100 \times {5.4375 \over 5.4375+ 1 \div \sqrt{5.4375}} = 92.89 \\%$$
 
 Which is the same as
 
-$$1 - 92.89\% = 7.31 \\% \text{ risk of failiure}$$
+$$1 - 92.89 \\% = 7.31 \\% \text{ risk of failiure}$$
 
 ## External
 
