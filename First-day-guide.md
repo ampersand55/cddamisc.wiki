@@ -259,7 +259,7 @@ Starting as a gym teacher, baseball player, lumberjack or fire fighter will star
 
 ## A good and tested build for early game survival and combat
 
-This starting character relies on very high dodge value for the start and should be able to beat most zombies 1 vs 1 without even getting hit. You get +3 dodge from profession Ballroom dancer, +6 from dexterity, +3 from fast reflexes to a total of 12, which should give you 99%+ dodge chance against all starting zombies, see [[Hit and dodge chance table]].
+This starting character relies on very high dodge value for the start and should be able to beat most zombies 1 vs 1 without even getting hit. You get +3 dodge from profession Ballroom dancer, +6 from dexterity, +3 from fast reflexes to a total of 12, which should give you 99%+ dodge chance against all starting zombies, see [[Game-mechanics#dogdge-and-hit-chance]].
 
 It should play out about the same as the rest of the guide, with the exception that it doesn't start with a pocket knife. Try finding a medical scissors in the basement. If you can't find one, make a [makeshift knife](https://cdda-guide.nornagon.net/item/makeshift_knife). As you can generally face hostiles head on with this build without kiting, you can start with a [quarterstaff](https://cdda-guide.nornagon.net/item/q_staff) instead of a cudgel or spear, it will be better against high-armor zombies but drain more stamina. 
 
