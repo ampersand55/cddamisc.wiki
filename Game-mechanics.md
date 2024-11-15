@@ -297,7 +297,7 @@ $$\text{Adjusted skill} \over 4 \times \text{CBM difficulty}$$
 
 Your `chance_of_success` of operation is:
 
-$$\text{Skill difficulty parameter} \over \text{Skill difficulty parameter} + \sqrt{1 \over kill difficulty parameter}$$
+$$\text{Skill difficulty parameter} \over \text{Skill difficulty parameter} + \sqrt{1 \over \text{skill difficulty parameter}}$$
 
 ## Example
 
