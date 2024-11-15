@@ -13,9 +13,6 @@
 
 ## Intro
 
-Tools Required
-
-- 1 tool with [fine metal sawing](https://cdda-guide.nornagon.net/tool_quality/SAW_M_FINE) of 1 or more.
 Acquiring a vehicle is one of the first things you should do in Cataclysm: Dark days ahead. It lets you explore the map safely as its faster than zombies and it provides storage space for when you are scavenging. 
 
 These vehicles are all 1 square and neither require high mechanics skill or advanced materials or tools like welding. As these vehicles are only 1 square, they can be used as shopping carts and be [g]rabbed and pulled into buildings. They are generally to heavy to pulled along on offroad tiles though. 
