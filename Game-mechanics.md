@@ -1,8 +1,8 @@
 - [Damage and DPS](#damage-and-dps)
   - [Attack speed](#attack-speed)
+    - [Weapon move cost](#weapon-move-cost)
     - [Base move cost](#base-move-cost)
-    - [Skill cost](#skill-cost)
-    - [Total move cost](#total-move-cost)
+  - [Total movecost](#total-movecost)
 - [Dogdge and hit chance](#dogdge-and-hit-chance)
   - [Dodge chance table](#dodge-chance-table)
   - [Modifiers](#modifiers)
@@ -13,31 +13,35 @@
 
 # Damage and DPS
 
-Weapon move cost
+## Attack speed
+
+### Weapon move cost
 
 $$65 + {\text{volume} \over 65} + {\text{weight} \over 60}$$
 
 With volume in mililiters and weight in gram.
 
-## Attack speed
 
 ### Base move cost
 
 $$\text{base move cost}={\text{weapon movecost} \over 2}$$
 
-### Skill cost
+## Total movecost
 
-$$\text{skill cost}=\text{base move cost} \times {(15 - \text{melee skill}) \over 15}$$
+$$
+\text{base move cost}={\text{weapon movecost} \over 2}
 
-### Total move cost
+\begin{flalign}
 
-$\text{total movecost}=\text{base move cost}$
-
-$\times \text{ }(1 + ({1 \over 4} - \text{stamina ratio} \times 4))$
-
-$+ \text{ base move cost} \times {(15 - \text{melee skill}) \over 15}$
-
-$-{\text{dexterity} \over 2}$
+\begin{aligned}
+    & \text{total movecost}= \\ 
+    & \text{base move cost} \\
+    & \times \text{ }(1 + ({1 \over 4} - \text{stamina ratio} \times 4)) \\
+    & + \text{ base move cost} \times {(15 - \text{melee skill}) \over 15} \\
+    & -{\text{dexterity} \over 2}
+    
+\end{flalign}
+$$
 
 # Dogdge and hit chance
 
