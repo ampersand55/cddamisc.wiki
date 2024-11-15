@@ -31,13 +31,16 @@ $$\text{skill cost}=\text{base move cost} \times {(15 - \text{melee skill}) \ove
 
 ### Total move cost
 
-$$\text{total movecost}=\text{base move cost} 
+$$
+
+\text{total movecost}=\text{base move cost} 
 
 \times \text{ }(1 + ({1 \over 4} - \text{stamina ratio} \times 4)) 
 
 + \text{ base move cost} \times {(15 - \text{melee skill}) \over 15} 
 
--{\text{dexterity} \over 2}$$
+-{\text{dexterity} \over 2}
+$$
 
 
 
