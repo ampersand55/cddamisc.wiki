@@ -33,7 +33,6 @@ $$
 
 \begin{flalign}
 
-\begin{aligned}
     & \text{total movecost}= \\ 
     & \text{base move cost} \\
     & \times \text{ }(1 + ({1 \over 4} - \text{stamina ratio} \times 4)) \\
