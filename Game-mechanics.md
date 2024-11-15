@@ -1,6 +1,8 @@
 - [Reality bubble](#reality-bubble)
 - [Encumbrance and character modifiers](#encumbrance-and-character-modifiers)
   - [Limb scores](#limb-scores)
+    - [By limb score](#by-limb-score)
+    - [By body part score](#by-body-part-score)
   - [Character modifiers](#character-modifiers)
 - [Damage and DPS](#damage-and-dps)
   - [Attack speed](#attack-speed)
@@ -32,90 +34,90 @@ Some things that do update outside the reality bubble:
 
 # Encumbrance and character modifiers
 
-Encumbrance affects almost every aspect of the game. Encumbrance on a bodypart reduced its limb score, and limb scores are in turn used to calculate character modifiers that effects almost everything you do in the game.
+Encumbrance affects almost every aspect of the game. Each encumbrace on a body part reduces its body part score by 2.5, rounded down, and each body part score reduces one or more limb scores. 
+
+Some limb scores have direct impact on the game, such as move speed and night vision, and some are used to calculate charater modifiers, such as dodge or dispersion.
 
 Keeping encumbrace on a body part below 5 usually doesn't reduce its limb score.
 
 ## Limb scores
 
-By modifier:
+### By limb score
 
 $$
 \begin{aligned}
 
-
-\text{balance} &= 0.7 \times \text{torso} + 0.15 \times \text{left arm} + 0.15 \times \text{right arm} \\
+ \text{balance} &= 0.7 \times \text{torso} + 0.15 \times \text{left arm} + 0.15 \times \text{right arm} \\
 \text{reaction} &= 0.3 \times \text{head} + 0.7 \times \text{eyes} \\
-\text{vision} &= 1 \times \text{eyes} \\
-\text{night vis} &= 1 \times \text{eyes} \\
-\text{breathing} &= 1 \times \text{mouth} \\
+\text{vision} &= \text{eyes} \\
+\text{night vis} &= \text{eyes} \\
+\text{breathing} &= \text{mouth} \\
 \text{manip} &= 0.05 \times \text{mouth} + 0.1 \times \text{left arm} + 0.1 \times \text{right arm} + 0.5 \times \text{left hand} + 0.5 \times \text{right hand} + 0.1 \times \text{left leg} + 0.1 \times \text{right leg} + 0.1 \times \text{left foot} + 0.1 \times \text{right foot} \\
-\text{consume liquid} &= 1 \times \text{mouth} \\
-\text{consume solid} &= 1 \times \text{mouth} \\
+\text{consume liquid} &= \text{mouth} \\
+\text{consume solid} &= \text{mouth} \\
 \text{lift} &= 0.5 \times \text{left arm} + 0.5 \times \text{right arm} \\
-\text{block} &= 1 \times \text{left arm} + 1 \times \text{right arm} + 1 \times \text{left leg} + 1 \times \text{right leg} \\
+\text{block} &= \text{left arm} + \text{right arm} + \text{left leg} + \text{right leg} \\
 \text{swim} &= 0.1 \times \text{left arm} + 0.1 \times \text{right arm} + 0.15 \times \text{left hand} + 0.15 \times \text{right hand} + 0.15 \times \text{left leg} + 0.15 \times \text{right leg} + 0.1 \times \text{left foot} + 0.1 \times \text{right foot} \\
 \text{crawl} &= 0.3 \times \text{left arm} + 0.3 \times \text{right arm} + 0.2 \times \text{left leg} + 0.2 \times \text{right leg} \\
 \text{grip} &= 0.5 \times \text{left hand} + 0.5 \times \text{right hand} \\
 \text{move speed} &= 0.5 \times \text{left leg} + 0.5 \times \text{right leg} \\
 \text{footing} &= 0.5 \times \text{left foot} + 0.5 \times \text{right foot} \\
 
-
 \end{aligned}
 $$
 
-By bodypart:
+### By body part score
 
 $$
 
 \begin{aligned}
 
- \text{torso modifies  } &0.7 \times \text{balance} \\
-\text{big head modifies  } &0.3 \times \text{reaction} \\
-\text{head modifies  } &0.3 \times \text{reaction} \\
-\text{eyes modifies  } &1 \times \text{vision} \\
- &1 \times \text{night vis} \\
+ \text{torso limb scores } &0.7 \times \text{balance} \\
+\text{big head limb scores } &0.3 \times \text{reaction} \\
+\text{head limb scores } &0.3 \times \text{reaction} \\
+\text{eyes limb scores } &\text{vision} \\
+ &\text{night vis} \\
  &0.7 \times \text{reaction} \\
-\text{mouth modifies  } &1 \times \text{breathing} \\
+\text{mouth limb scores } &\text{breathing} \\
  &0.05 \times \text{manip} \\
- &1 \times \text{consume liquid} \\
- &1 \times \text{consume solid} \\
-\text{left arm modifies  } &0.1 \times \text{manip} \\
+ &\text{consume liquid} \\
+ &\text{consume solid} \\
+\text{left arm limb scores } &0.1 \times \text{manip} \\
  &0.5 \times \text{lift} \\
  &0.15 \times \text{balance} \\
- &1 \times \text{block} \\
+ &\text{block} \\
  &0.1 \times \text{swim} \\
  &0.3 \times \text{crawl} \\
-\text{right arm modifies  } &0.1 \times \text{manip} \\
+\text{right arm limb scores } &0.1 \times \text{manip} \\
  &0.5 \times \text{lift} \\
  &0.15 \times \text{balance} \\
- &1 \times \text{block} \\
+ &\text{block} \\
  &0.1 \times \text{swim} \\
  &0.3 \times \text{crawl} \\
-\text{left hand modifies  } &0.5 \times \text{grip} \\
+\text{left hand limb scores } &0.5 \times \text{grip} \\
  &0.5 \times \text{manip} \\
  &0.15 \times \text{swim} \\
-\text{right hand modifies  } &0.5 \times \text{grip} \\
+\text{right hand limb scores } &0.5 \times \text{grip} \\
  &0.5 \times \text{manip} \\
  &0.15 \times \text{swim} \\
-\text{left leg modifies  } &0.1 \times \text{manip} \\
+\text{left leg limb scores } &0.1 \times \text{manip} \\
  &0.5 \times \text{move speed} \\
  &0.15 \times \text{swim} \\
- &1 \times \text{block} \\
+ &\text{block} \\
  &0.2 \times \text{crawl} \\
-\text{right leg modifies  } &0.1 \times \text{manip} \\
+\text{right leg limb scores } &0.1 \times \text{manip} \\
  &0.5 \times \text{move speed} \\
  &0.15 \times \text{swim} \\
- &1 \times \text{block} \\
+ &\text{block} \\
  &0.2 \times \text{crawl} \\
-\text{left foot modifies  } &0.1 \times \text{manip} \\
+\text{left foot limb scores } &0.1 \times \text{manip} \\
  &0.5 \times \text{footing} \\
  &0.1 \times \text{swim} \\
-\text{right foot modifies  } &0.1 \times \text{manip} \\
+\text{right foot limb scores } &0.1 \times \text{manip} \\
  &0.5 \times \text{footing} \\
  &0.1 \times \text{swim} \\
-\text{debug tail modifies  } &0.5 \times \text{manip} \\
- &1 \times \text{balance} \\
+\text{debug tail limb scores } &0.5 \times \text{manip} \\
+ &\text{balance} \\
  &0.15 \times \text{swim} \\
  &2 \times \text{lift} \\
  &5 \times \text{block} \\
@@ -169,7 +171,7 @@ $$
 
 ### Weapon move cost
 
-$$65 + {\text{volume} \over 65} + {\text{weight} \over 60}$$
+$$65 + {\text{volume} \over 62.5} + {\text{weight} \over 60}$$
 
 With volume in mililiters and weight in gram.
 
@@ -181,9 +183,8 @@ $$\text{base move cost}={\text{weapon movecost} \over 2}$$
 
 $$
 \begin{aligned}
-&\text{total movecost} = \\ 
-&\text{base move cost} \\
-&\times \text{ }(1 + ({1 \over 4} - \text{stamina ratio} \times 4)) \\
+\text{total movecost} = &\\ 
+\text{base move cost} & \times \text{ }(1 + ({1 \over 4} - \text{stamina ratio} \times 4)) \\
 &+ \text{ base move cost} \times {(15 - \text{melee skill}) \over 15} \\
 &-{\text{dexterity} \over 2} 
 \end{aligned}
@@ -266,7 +267,7 @@ The dodge chance follows a cumulative normal distribution with the mean being $\
   * Leg encumbrance (medium impact)
   * Foot encumbrance (high impact)
   * Eye encumbrance (highest impact)
-
+  * Also see Dodge chance modifier undner [Character modifiers](#character-modifiers)
 
 # Bionic installation chance
 
