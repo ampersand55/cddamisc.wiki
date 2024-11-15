@@ -30,6 +30,7 @@ $$\text{base move cost}={\text{weapon movecost} \over 2}$$
 
 $$
 \text{base move cost}={\text{weapon movecost} \over 2}
+
 \begin{equation}
 &\text{total movecost}= \\ 
 &\text{base move cost} \\
