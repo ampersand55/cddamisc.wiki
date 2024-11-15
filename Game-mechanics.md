@@ -30,13 +30,13 @@ $$\text{base move cost}={\text{weapon movecost} \over 2}$$
 
 $$
 \text{base move cost}={\text{weapon movecost} \over 2}
-\begin{align*}
+\begin{alignedat}
 &\text{total movecost}= \\ 
 &\text{base move cost} \\
 &\times \text{ }(1 + ({1 \over 4} - \text{stamina ratio} \times 4)) \\
 &+ \text{ base move cost} \times {(15 - \text{melee skill}) \over 15} \\
 &-{\text{dexterity} \over 2} 
-\end{align*}
+\end{alignedat}
 $$
 
 
