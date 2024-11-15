@@ -31,7 +31,7 @@ $$\text{base move cost}={\text{weapon movecost} \over 2}$$
 $$
 \text{base move cost}={\text{weapon movecost} \over 2}
 
-\begin{flalign}
+\begin{aligned}
 
     & \text{total movecost}= \\ 
     & \text{base move cost} \\
@@ -39,7 +39,7 @@ $$
     & + \text{ base move cost} \times {(15 - \text{melee skill}) \over 15} \\
     & -{\text{dexterity} \over 2}
     
-\end{flalign}
+\end{aligned}
 $$
 
 # Dogdge and hit chance
