@@ -49,13 +49,32 @@ If you have a fast weapon or a weapon with range attack you can usually kite ene
 
 If you press wait `5` until they are near you, you should be able to get a free hit on every starting zombie except runners and dogs. You'll also get +1/+2 to hit bonus from brawling. After hitting them, walk or run away until they are more than 1 square away and repeat. It's best to have them come at you diagonally. Firstly it has a higher move cost to move diagonally, and secondly its harder to get surrounded. 
 
-If you have a fast attack speed weapon (<90 movecost) you can do kite most hostiles when they are at the square next to you. If you have a reach attack weapon, such as a spear, with 180 movecost or less, you can do this when they are two squares away. 
+If you have a fast attack speed weapon (<90 movecost) you can do kite most hostiles when they are at the square next to you. If you have a reach attack weapon, such as a spear, with 180 movecost or less, you can do this when they are two tiles away. 
 
 Some flying quick enemies, such as wasps, manhacks and flesh raptors, can't be kited.
 
 Some quick enemies such as runners, dogs and mi-gos can be kited using the terrain.
 
 ## Reach attacks from a safe position
+
+Weapons with a [reach attack](https://cdda-guide.nornagon.net/json_flag/REACH_ATTACK) you can attack hostiles from 2 tiles away, and from higher z-level. 
+
+* You can attack monster from behind terrain and furniture with the [THIN_OBSTACLE](https://cdda-guide.nornagon.net/json_flag/THIN_OBSTACLE) flag. This includes:
+  * wire gate
+  * chainlink fence
+  * picket fence
+  * road barricade
+* You can climb up buildings and trees with `>`.
+  * Trees in particlar are great for this.
+  * Many city buildings have a downspout that can be climbed.
+  * You can climb up a roof if you have something to brace against. That is if you stand on a tile in between what you want to climb and some support, this includes:
+    * Trees
+    * Fences
+    * Bookshelves and similar furniture
+    * Inside corners of buildings where you canstand between two diagonal tiles
+    * Bicycles, rolling trash cans and other vehicles
+    * You can fold up a vehicle made from a single foldable light frame or skateboard deck with you so to always have something to climb
+
 
 # Using terrain and move cost mechanics
 
@@ -97,17 +116,17 @@ We move orthogonality over a two tile table with 200 move cost starting from a r
 * Move up/down stairs (100)
 * Open door/window (100)
 * Close door/window (90)
+* Retrieving something from most backpacks (300)
 * Climb up downspout (750)
 * Climb down downspout (200)
 * Climb down by lowering yourself of the ledge (200)
 * Climb up chain link fence (450)
 * Climb down chain link fence (50)
+* Climb up tree (1000)
 * Climb up using vehicle to brace yourself with (950)
-* Climb up using tree to brace yourself with (1000)
 * Climb up using furniture to brace yourself with (1050)
 * Open/close mechanical winch (1800)
 * Eating a pill base cost (500)
-* Starting a vehicle (100)
 * Dropping what's in your hand (0)
 
 ### Tiles with 400 move cost

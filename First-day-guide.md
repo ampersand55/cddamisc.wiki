@@ -7,7 +7,7 @@
 - [If you need to abort](#if-you-need-to-abort)
   - [Making food](#making-food)
 - [The goal is to reach any building in the nearest town safely and set it on fire](#the-goal-is-to-reach-any-building-in-the-nearest-town-safely-and-set-it-on-fire)
-  - [Your first base and scavenging](#your-first-base-and-scavenging)
+  - [Early game plan](#early-game-plan)
 - [If you simply want an easier early game](#if-you-simply-want-an-easier-early-game)
   - [Full moon first nights](#full-moon-first-nights)
   - [Making a more powerful starting character](#making-a-more-powerful-starting-character)
@@ -48,18 +48,22 @@ This is for people who's completed the tutorial and have tried playing a few tim
         * Has a reach attack which makes it slightly easier to kite hostiles on open ground and enables some [[Combat tactics]] where you can attack hostiles from higher ground or from behind fences.
         * Does a different type of damage that's better against some zombies, like [fat zombie](https://cdda-guide.nornagon.net/monster/mon_zombie_fat).
     3. Throwing [rocks](https://cdda-guide.nornagon.net/item/rock) and [chunks of steel](https://cdda-guide.nornagon.net/item/rock)
-        * Very easy to get.
-          * Go to the roof of refugee center and smash the [solar panel](https://cdda-guide.nornagon.net/vehicle_part/ap_ground_solar_panel) for 8-32 chunks of steel.
-          * Get a rock and practice `dodge (beginner)` until you get level 3.
-          * Go into the woods and collect rocks and smash [small boulders](https://cdda-guide.nornagon.net/furniture/f_boulder_small) to get rocks, flaking rocks and flint. [Medium boulders](https://cdda-guide.nornagon.net/furniture/f_boulder_medium) can be smashed with a [home wrecker](https://cdda-guide.nornagon.net/item/homewrecker) for more rocks.
-          * Vehicles can be smashed for chunks of steel.
-          * Most items can be thrown, but only the bash damage gets applied. 
-        * The aim window for throwing items is currently bugged. You can generally hit zombies if it says you have three `+` (or `90% miss` depending on your `Aim window display style`) in your aim window.
-        * It's generally convenient to add rocks and chunks of steel to autopickup rules. Go to `[i]nventory`, and select rock or chunk with `[enter]` and choose `[+]Auto pickup`. You might also want to `=reassign` it to `[t]` so you can `[t]hrow` and `[t]select` your item with the same key.
         * Very safe against single hostiles, but if there's multiple hostiles and you run out of ammo, you'll have to flee and will have a hard time to retrieve your ammo.
         * Not effective against hostiles with high bash armor. It can take up to 20 rocks to kill a fat zombie.
         * Does not train your melee skill or dodge skill, which can make it hard to transition to a melee weapon. 
-        * Throwing in general has a few bugs that might get fixed in the future.
+        * Getting chunk of steel:
+          * Go to the roof of refugee center and smash the [solar panel](https://cdda-guide.nornagon.net/vehicle_part/ap_ground_solar_panel) for 8-32 chunks of steel.
+           * Vehicles can be smashed for chunks of steel.
+        * Getting rock:
+          * Collect rocks in the woods.
+          * Smash [small boulders](https://cdda-guide.nornagon.net/furniture/f_boulder_small)
+          * Smash [Medium boulders](https://cdda-guide.nornagon.net/furniture/f_boulder_medium), requirese a [home wrecker](https://cdda-guide.nornagon.net/item/homewrecker).
+        * Misc Info:
+          * Using a rock, practice `dodge (beginner)` until you get level 3.
+          * Most items can be thrown, but only the bash damage gets applied. 
+          * The aim window for throwing items is currently bugged. You can generally hit zombies if it says you have three `+` (or `90% miss` depending on your `Aim window display style`) in your aim window.
+          * It's generally convenient to add rocks and chunks of steel to autopickup rules. Go to `[i]nventory`, and select rock or chunk with `[enter]` and choose `[+]Auto pickup`. You might also want to `=reassign` it to `[t]` so you can `[t]hrow` and `[t]select` your item with the same key.
+          * Throwing in general has a few bugs that might get fixed in the future.
     4. Some other weapons that can be made from the evac shelter are:
         * [quarterstaff](https://cdda-guide.nornagon.net/item/q_staff)
         * [copper knife](https://cdda-guide.nornagon.net/item/copper_knife)
@@ -160,7 +164,7 @@ Note that forests can be dangerous, and you should ideally only forage the outsk
 
 Setting fire to 2-3 adjacent wooden squares usually ensures that the fire spreads quickly. When you set a building on fire, all hostiles will be attracted to the sound of it collapsing and suicide into it as long as you're not in their sight range. Then try to lure other enemies into the burning building by pulling them near it and then disappear out of their line of sight. 
 
-## Your first base and scavenging
+## Early game plan
 
 When zombies within a couple of blocks are cleared, look for a building that's on the outskirts of town to set up camp. If possible with access to water, a fireplace and a bed. 
 
@@ -168,19 +172,20 @@ For faster crafting, you can `[*]deconstruct` a [workbench](https://cdda-guide.n
 
 Then `[g]rab` a rolling trash can, and start scavenging. 
 
-In the first round we're usually looking for:
+In the first round some things that are generally useful:
 
 Tools
   * Hammer
   * Screwdriver
   * Lighter
   * Candle
+  * Pot
   * Flashlight
   * X-Acto knife
   * Wood saw or bow saw
   * Adjustable wrench
   * Hacksaw
-  * Pot
+  * Sewing kit or Tailor's kit
   * Cordless drill or power drill
 
 Medicine
@@ -192,19 +197,19 @@ Medicine
 Materials
   * Thread
   * Duct tape
-  * Batteries
 
 Misc
   * Food and drink
   * Manuals to teach us recipes
   * A working vehicle
   * Glass bottle to make Molotov cocktails
+  * Batteries
+  * Materials, such as thread, duct tape.
 
 If we're lucky:
   * Guns and ammo
   * Better weapon, such as a baseball bat
   * Riot armor
-
 
 # If you simply want an easier early game
 
