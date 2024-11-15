@@ -7,7 +7,7 @@
 - [If you need to abort](#if-you-need-to-abort)
   - [Making food](#making-food)
 - [The goal is to reach any building in the nearest town safely and set it on fire](#the-goal-is-to-reach-any-building-in-the-nearest-town-safely-and-set-it-on-fire)
-  - [Your first base](#your-first-base)
+  - [Your first base and scavenging](#your-first-base-and-scavenging)
 - [If you simply want an easier early game](#if-you-simply-want-an-easier-early-game)
   - [Full moon first nights](#full-moon-first-nights)
   - [Making a more powerful starting character](#making-a-more-powerful-starting-character)
@@ -47,14 +47,23 @@ This is for people who's completed the tutorial and have tried playing a few tim
           * If you don't have a forest nearby or the tools to set something in fire, you can make a [regular wooden spear](https://cdda-guide.nornagon.net/item/spear_wood_simple), it takes a lot longer though.
         * Has a reach attack which makes it slightly easier to kite hostiles on open ground and enables some [[Combat tactics]] where you can attack hostiles from higher ground or from behind fences.
         * Does a different type of damage that's better against some zombies, like [fat zombie](https://cdda-guide.nornagon.net/monster/mon_zombie_fat).
-    3. Some other weapons that can be made from the evac shelter are:
+    3. Throwing [rocks](https://cdda-guide.nornagon.net/item/rock) and [chunks of steel](https://cdda-guide.nornagon.net/item/rock)
+        * Very easy to get.
+          * Go to the roof of refugee center and smash the [solar panel](https://cdda-guide.nornagon.net/vehicle_part/ap_ground_solar_panel) for 8-32 chunks of steel.
+          * Get a rock and practice `dodge (beginner)` until you get level 3.
+          * Go into the woods and collect rocks and smash [small boulders](https://cdda-guide.nornagon.net/furniture/f_boulder_small) to get rocks, flaking rocks and flint. [Medium boulders](https://cdda-guide.nornagon.net/furniture/f_boulder_medium) can be smashed with a [home wrecker](https://cdda-guide.nornagon.net/item/homewrecker) for more rocks.
+          * Vehicles can be smashed for chunks of steel.
+          * Most items can be thrown, but only the bash damage gets applied. 
+        * The aim window for throwing items is currently bugged. You can generally hit zombies if it says you have three `+` (or `90% miss` depending on your `Aim window display style`) in your aim window.
+        * It's generally convenient to add rocks and chunks of steel to autopickup rules. Go to `[i]nventory`, and select rock or chunk with `[enter]` and choose `[+]Auto pickup`. You might also want to `=reassign` it to `[t]` so you can `[t]hrow` and `[t]select` your item with the same key.
+        * Very safe against single hostiles, but if there's multiple hostiles and you run out of ammo, you'll have to flee and will have a hard time to retrieve your ammo.
+        * Not effective against hostiles with high bash armor. It can take up to 20 rocks to kill a fat zombie.
+        * Does not train your melee skill or dodge skill, which can make it hard to transition to a melee weapon. 
+        * Throwing in general has a few bugs that might get fixed in the future.
+    4. Some other weapons that can be made from the evac shelter are:
         * [quarterstaff](https://cdda-guide.nornagon.net/item/q_staff)
         * [copper knife](https://cdda-guide.nornagon.net/item/copper_knife)
           * Get a chunk of copper by smashing a sink in the basement, and then `[b]disassemble` the copper tubing.
-        * [atlatl](https://cdda-guide.nornagon.net/item/atlatl) 
-          * Find a rock or sharp rock in the forest and do the practice recipe `throwing (beginner)` until you get level 3.
-          * `[b]disassemble` the trash can to get plastic chunks for [wooden atlatl spear](https://cdda-guide.nornagon.net/item/wood_atlatl_spear). You make 2 spears per recipe, it takes about 3 throws to kill a zombie. I recommend crafting the recipe 4 times for a total of 8 atlatl spears. You can generally loot the spears from the corpses, but sometimes they break. 
-          * To store the atlatl spears you'll need to find a rope or uninstall a seatbelt from a vehicle.
 16. Make sure you aren't over-encumbered, then go to the forest and find some birches,  `[e]xamine` them to pick birch bark until you have 5. Then make a straw hat and wear it for glare protection.
 17. You look some useful items and drop the rest:
     * 2 bottles of water.
@@ -151,7 +160,7 @@ Note that forests can be dangerous, and you should ideally only forage the outsk
 
 Setting fire to 2-3 adjacent wooden squares usually ensures that the fire spreads quickly. When you set a building on fire, all hostiles will be attracted to the sound of it collapsing and suicide into it as long as you're not in their sight range. Then try to lure other enemies into the burning building by pulling them near it and then disappear out of their line of sight. 
 
-## Your first base
+## Your first base and scavenging
 
 When zombies within a couple of blocks are cleared, look for a building that's on the outskirts of town to set up camp. If possible with access to water, a fireplace and a bed. 
 
@@ -159,7 +168,7 @@ For faster crafting, you can `[*]deconstruct` a [workbench](https://cdda-guide.n
 
 Then `[g]rab` a rolling trash can, and start scavenging. 
 
-In the first round we typically want to find:
+In the first round we're usually looking for:
 
 Tools
   * Hammer
@@ -171,13 +180,31 @@ Tools
   * Wood saw or bow saw
   * Adjustable wrench
   * Hacksaw
+  * Pot
   * Cordless drill or power drill
 
 Medicine
-  * Antiseptic or hydrogen peroxide
+  * Antiseptic,  hydrogen peroxide or antiseptic powder
   * Bandages, medical gauze or hemostatic powder
+  * Pain meds
+  * Gummy vitamin or Multivitamin 
 
-Some food and drink
+Materials
+  * Thread
+  * Duct tape
+  * Batteries
+
+Misc
+  * Food and drink
+  * Manuals to teach us recipes
+  * A working vehicle
+  * Glass bottle to make Molotov cocktails
+
+If we're lucky:
+  * Guns and ammo
+  * Better weapon, such as a baseball bat
+  * Riot armor
+
 
 # If you simply want an easier early game
 
@@ -187,11 +214,11 @@ But if you consistently die to the point of you not having fun, there are some t
 
 ## Full moon first nights
 
-In the `DESCRIPTION` tab on character creation, press `#` to set cataclysm (and game) start date and set it to `day 72` and hour 8. This means you'll get a full moon the first couple of nights. 
+In the `DESCRIPTION` tab on character creation, press `#` to set cataclysm (and game) start date and set it to `day 72` and hour 8. This means you'll get a full moon the first couple of nights.
 
-When there's full moon and clear weather, you get the same vision range as if it was the day, but zombies can't see you. This makes night raiding towns quite easy, you only need to break their short vision range. In this scenario, you can stay at the evac shelter until around 21:00, and then scavenge the town with much less risk. 
+When there's full moon and clear weather, you get the same vision range as if it was the day, but zombies can't see you. This makes night-raiding towns quite easy, you only need to break their short vision range. In this scenario, you can stay at the evac shelter until around 21:00, and then scavenge the town with much less risk. I would still recommend settings houses on fire, but 
 
-You get a similar advantage by selecting the trait `Night Vision` at character creation.
+You also get decent night vision with the trait `Night Vision` at character creation, with that and 9+ perception you get 5 squares of vision, which is usually enough to avoid most starting hostiles.
 
 ## Making a more powerful starting character
 
@@ -210,7 +237,7 @@ Starting as a gym teacher, baseball player, lumberjack or fire fighter will star
 **Intelligence** help with crafting and reading speed and does very little for early game survivability.
 </dd>
   <dt>Traits</dt>
-    <dd>Some good traits for early-game survivability are:
+    <dd>Some good traits for early-game survivability are:<br><br>
 
 **Fast reflexes** will give you a permanent +3 dodge. If you combine that with high dexterity you'll be extremely hard to hit in close combat, assuming you're unencumbered. Insanely good at any stage of the game for a melee character.
 
@@ -218,17 +245,18 @@ Starting as a gym teacher, baseball player, lumberjack or fire fighter will star
 
 **Fleet-footed** gives you 15% faster movement speed on even ground. With this you can out-walk zombie dogs and zombie runners assuming no negative status effects.
 
-**Indefatigable**, as running low or out of stamina is the most common cause of most deaths in the game.</dd>
+**Indefatigable**, as running low or out of stamina is the most common cause of most deaths in the game.
+
   <dt>Skills</dt>
-    <dd>Bashing weapons and dodge are the best skills for the play style in this guide.
+    <dd>Bashing weapons and dodge are the best skills for the play style described in this guide. 
 </dd>
 </dl>
 
 ## A good and tested build for early game survival and combat
 
-This starting character relies on very high dodge value for the start and should be able to beat most zombies 1 vs 1 without even getting hit. You get +3 dodge from profession Ballroom dancer, +6 from dexterity, +3 from fast reflexes to a total of 12, which should give you 99%+ dodge chance against all starting zombies, see [[Hit and dodge chance table]] 
+This starting character relies on very high dodge value for the start and should be able to beat most zombies 1 vs 1 without even getting hit. You get +3 dodge from profession Ballroom dancer, +6 from dexterity, +3 from fast reflexes to a total of 12, which should give you 99%+ dodge chance against all starting zombies, see [[Hit and dodge chance table]].
 
-It should play out about the same as the rest of the guide, with the exception that it doesn't start with a pocket knife. Try finding a medical scissors in the basement. If you can't find one, make a [makeshift knife](https://cdda-guide.nornagon.net/item/makeshift_knife). As you don't need to kite with this build, you can make a quarterstaff instead of a cudgel, it will be better against high-armor zombies but drain more stamina. 
+It should play out about the same as the rest of the guide, with the exception that it doesn't start with a pocket knife. Try finding a medical scissors in the basement. If you can't find one, make a [makeshift knife](https://cdda-guide.nornagon.net/item/makeshift_knife). As you can generally face hostiles head on with this build without kiting, you can start with a [quarterstaff](https://cdda-guide.nornagon.net/item/q_staff) instead of a cudgel or spear, it will be better against high-armor zombies but drain more stamina. 
 
 <dl>
   <dt>Scenario</dt>
