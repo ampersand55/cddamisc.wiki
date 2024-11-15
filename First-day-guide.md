@@ -33,7 +33,7 @@ This is for people who's completed the tutorial and have tried playing a few tim
 12. `[b]disassemble` the long string from the window to get short string.
 13. `[b]disassemble` one short string from the window to get thread.
 14. Make hand wraps and headscarf and equip them for cold protection. This should get you to tailoring level 1.
-15. Make a weapon and wield it. There are two weapons I recommend:
+15. Make a weapon and wield it. There are three weapons I recommend:
     1. [Cudgel](https://cdda-guide.nornagon.net/item/cudgel)
        * Faster and easier to make.
        * Slightly more damage per second.
@@ -70,11 +70,11 @@ This is for people who's completed the tutorial and have tried playing a few tim
           * Get a chunk of copper by smashing a sink in the basement, and then `[b]disassemble` the copper tubing.
 16. Make sure you aren't over-encumbered, then go to the forest and find some birches,  `[e]xamine` them to pick birch bark until you have 5. Then make a straw hat and wear it for glare protection.
 17. You look some useful items and drop the rest:
-    * 2 bottles of water.
+    * 2 bottles of water
     * Thread
-    * Bandages, antiseptic and medical scissors in the basement. 
-    * Lighter, flashlight.
-    * If you have a NPC, try trading everything you don't use.
+    * Bandages, antiseptic and medical scissors in the basement
+    * Lighter, flashlight
+    * If you have a NPC, try trading everything you don't use
 
 Now we're ready to head out. We could make more stuff, but we don't want to waste daylight. Make sure you aren't over-encumbered. You should have max 5 encumbrance on any body part and a dodge value that is your dexterity/2 + 1. It will be somewhat difficult to kill the first couple of enemies. 
 
@@ -133,7 +133,7 @@ If you are just waiting for your pain to go down, here's some stuff to do while 
 * Light gloves: Make some for warmth.
 * Practice the `health care (beginner)` recipe to get `would care` proficiency.
 * Find a rock in the forest and practice `throwing (beginner)` until you get throwing level 3.
-* If you started with a cudge, make a fire
+* If you started with a cudgel, make a [fire-hardened wooden spear](https://cdda-guide.nornagon.net/item/spear_wood).
 
 If you are seriously damaged you might have to spend the night in the evac shelter. Then follow these steps:
 
@@ -162,7 +162,11 @@ Note that forests can be dangerous, and you should ideally only forage the outsk
 
 # The goal is to reach any building in the nearest town safely and set it on fire
 
-Setting fire to 2-3 adjacent wooden squares usually ensures that the fire spreads quickly. When you set a building on fire, all hostiles will be attracted to the sound of it collapsing and suicide into it as long as you're not in their sight range. Then try to lure other enemies into the burning building by pulling them near it and then disappear out of their line of sight. 
+When you set a building on fire, all hostiles will be attracted to the sound of it collapsing and suicide into it as long as you're not in their sight range. Then try to lure other enemies into the burning building by pulling them near it and then disappear out of their line of sight. 
+
+Setting fire to 2-4 adjacent wooden squares usually ensures that the fire spreads quickly.
+
+Note that the game doesn't update most things if they occur more than 66 tiles, or 2.75 overmap tiles from the player. This is often referred to as the reality bubble. 
 
 ## Early game plan
 

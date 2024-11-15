@@ -1,3 +1,7 @@
+- [Reality bubble](#reality-bubble)
+- [Encumbrance and character modifiers](#encumbrance-and-character-modifiers)
+  - [Limb scores](#limb-scores)
+  - [Character modifiers](#character-modifiers)
 - [Damage and DPS](#damage-and-dps)
   - [Attack speed](#attack-speed)
     - [Weapon move cost](#weapon-move-cost)
@@ -11,6 +15,153 @@
 - [Bionic installation chance](#bionic-installation-chance)
   - [Example](#example)
   - [External](#external)
+
+# Reality bubble
+
+Most things happening on map only occurs within that's often kalled the *reality bubble*. It's 132x132 squares centered around the player, or 2.75 overmap squares in either direction.
+
+This includes:
+
+* Monster movement and actions, such as fungaloids.
+* Fire and environmental effects
+
+Some things that do update outside the reality bubble:
+
+* Food spoilage
+* Battery chargers
+
+# Encumbrance and character modifiers
+
+Encumbrance affects almost every aspect of the game. Encumbrance on a bodypart reduced its limb score, and limb scores are in turn used to calculate character modifiers that effects almost everything you do in the game.
+
+Keeping encumbrace on a body part below 5 usually doesn't reduce its limb score.
+
+## Limb scores
+
+By modifier:
+
+$$
+\begin{aligned}
+
+
+\text{balance} &= 0.7 \times \text{torso} + 0.15 \times \text{left arm} + 0.15 \times \text{right arm} \\
+\text{reaction} &= 0.3 \times \text{head} + 0.7 \times \text{eyes} \\
+\text{vision} &= 1 \times \text{eyes} \\
+\text{night vis} &= 1 \times \text{eyes} \\
+\text{breathing} &= 1 \times \text{mouth} \\
+\text{manip} &= 0.05 \times \text{mouth} + 0.1 \times \text{left arm} + 0.1 \times \text{right arm} + 0.5 \times \text{left hand} + 0.5 \times \text{right hand} + 0.1 \times \text{left leg} + 0.1 \times \text{right leg} + 0.1 \times \text{left foot} + 0.1 \times \text{right foot} \\
+\text{consume liquid} &= 1 \times \text{mouth} \\
+\text{consume solid} &= 1 \times \text{mouth} \\
+\text{lift} &= 0.5 \times \text{left arm} + 0.5 \times \text{right arm} \\
+\text{block} &= 1 \times \text{left arm} + 1 \times \text{right arm} + 1 \times \text{left leg} + 1 \times \text{right leg} \\
+\text{swim} &= 0.1 \times \text{left arm} + 0.1 \times \text{right arm} + 0.15 \times \text{left hand} + 0.15 \times \text{right hand} + 0.15 \times \text{left leg} + 0.15 \times \text{right leg} + 0.1 \times \text{left foot} + 0.1 \times \text{right foot} \\
+\text{crawl} &= 0.3 \times \text{left arm} + 0.3 \times \text{right arm} + 0.2 \times \text{left leg} + 0.2 \times \text{right leg} \\
+\text{grip} &= 0.5 \times \text{left hand} + 0.5 \times \text{right hand} \\
+\text{move speed} &= 0.5 \times \text{left leg} + 0.5 \times \text{right leg} \\
+\text{footing} &= 0.5 \times \text{left foot} + 0.5 \times \text{right foot} \\
+
+
+\end{aligned}
+$$
+
+By bodypart:
+
+$$
+
+\begin{aligned}
+
+ \text{torso modifies  } &0.7 \times \text{balance} \\
+\text{big head modifies  } &0.3 \times \text{reaction} \\
+\text{head modifies  } &0.3 \times \text{reaction} \\
+\text{eyes modifies  } &1 \times \text{vision} \\
+ &1 \times \text{night vis} \\
+ &0.7 \times \text{reaction} \\
+\text{mouth modifies  } &1 \times \text{breathing} \\
+ &0.05 \times \text{manip} \\
+ &1 \times \text{consume liquid} \\
+ &1 \times \text{consume solid} \\
+\text{left arm modifies  } &0.1 \times \text{manip} \\
+ &0.5 \times \text{lift} \\
+ &0.15 \times \text{balance} \\
+ &1 \times \text{block} \\
+ &0.1 \times \text{swim} \\
+ &0.3 \times \text{crawl} \\
+\text{right arm modifies  } &0.1 \times \text{manip} \\
+ &0.5 \times \text{lift} \\
+ &0.15 \times \text{balance} \\
+ &1 \times \text{block} \\
+ &0.1 \times \text{swim} \\
+ &0.3 \times \text{crawl} \\
+\text{left hand modifies  } &0.5 \times \text{grip} \\
+ &0.5 \times \text{manip} \\
+ &0.15 \times \text{swim} \\
+\text{right hand modifies  } &0.5 \times \text{grip} \\
+ &0.5 \times \text{manip} \\
+ &0.15 \times \text{swim} \\
+\text{left leg modifies  } &0.1 \times \text{manip} \\
+ &0.5 \times \text{move speed} \\
+ &0.15 \times \text{swim} \\
+ &1 \times \text{block} \\
+ &0.2 \times \text{crawl} \\
+\text{right leg modifies  } &0.1 \times \text{manip} \\
+ &0.5 \times \text{move speed} \\
+ &0.15 \times \text{swim} \\
+ &1 \times \text{block} \\
+ &0.2 \times \text{crawl} \\
+\text{left foot modifies  } &0.1 \times \text{manip} \\
+ &0.5 \times \text{footing} \\
+ &0.1 \times \text{swim} \\
+\text{right foot modifies  } &0.1 \times \text{manip} \\
+ &0.5 \times \text{footing} \\
+ &0.1 \times \text{swim} \\
+\text{debug tail modifies  } &0.5 \times \text{manip} \\
+ &1 \times \text{balance} \\
+ &0.15 \times \text{swim} \\
+ &2 \times \text{lift} \\
+ &5 \times \text{block} \\
+ &10 \times \text{consume solid} \\
+
+
+\end{aligned}
+$$
+
+## Character modifiers
+
+$$
+\begin{aligned}
+
+\text{Aim speed skill modifier} &= (built in) \\
+\text{Aim speed dexterity modifier} &= (built in) \\
+\text{Gun aim speed modifier} &=0.2 \times \text{grip}  +  0.2 \times \text{manip}  +  0.6 \times \text{lift} \\
+\text{Consume time multiplier for solid foods} &={ 1 \over \text{consume solid} } \\
+\text{Consume time multiplier for drinks} &={ 1 \over \text{consume liquid} } \\
+\text{Melee and thrown attack movement point modifier} &={ 1 \over \text{lift} } \\
+\text{Melee and thrown attack movement point modifier} &={ 1 \over \text{balance} } \\
+\text{Melee stamina cost} &={ 1 \over \text{lift} } \\
+\text{Reloading movement point cost} &={ 1 \over \text{manip} } \\
+\text{Dexterity when throwing items} &=\text{manip} \\
+\text{Hand dispersion when using ranged attacks} &={ 22.8 \over \text{manip} } \\
+\text{Sight dispersion when using ranged attacks} &={ 30 \over \text{vision} } \\
+\text{Move mode move cost modifier} &= (built in) \\
+\text{Grab break success modifier} &=\text{balance}  \times  2 \times \text{lift}  \times  \text{move speed}  \times  \text{grip} \\
+\text{Stamina move cost modifier} &= (built in) \\
+\text{Stamina Regeneration} &=\text{breathing} \\
+\text{Crawl speed move cost modifier} &={ 1.2 \over \text{crawl} } \\
+\text{Limb speed move cost modifier} &={ 1 \over \text{move speed} } \\
+\text{Footing move cost modifier} &={ 1 \over \text{footing} } \\
+\text{Fall damage modifier} &=\text{move speed}  \times  \text{footing}  \times  \text{reaction} \\
+\text{Slip prevention modifier} &={ 3 \times \text{grip}  +  2 \times \text{lift}  +  \text{footing} \over 6 } \\
+\text{Obstacle climb modifier} &={ 3 \times \text{crawl}  +  2 \times \text{grip}  +  \text{lift} \over 6 } \\
+\text{Maximum bleed intensity staunchable by hand} &=\text{grip}  \times  \text{manip} \\
+\text{Strength modifier} &=\text{lift} \\
+\text{Limb run cost modifier} &= (built in) \\
+\text{Swimming movement point cost} &={ 1 \over \text{swim} } \\
+\text{Melee attack rolls} &=\text{balance} \\
+\text{Dodge chance modifier} &=1.5 \times \text{balance}  \times  \text{move speed}  \times  \text{footing} \\
+
+\end{aligned}
+$$
+
 
 # Damage and DPS
 
@@ -38,6 +189,7 @@ $$
 \end{aligned}
 $$
 
+(more to be updated)
 
 # Dogdge and hit chance
 
