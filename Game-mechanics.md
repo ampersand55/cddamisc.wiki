@@ -21,7 +21,6 @@ $$65 + {\text{volume} \over 65} + {\text{weight} \over 60}$$
 
 With volume in mililiters and weight in gram.
 
-
 ### Base move cost
 
 $$\text{base move cost}={\text{weapon movecost} \over 2}$$
@@ -122,38 +121,52 @@ Your `adjusted_skill` (bionic install skill) is calculated as:
 
 With autodoc: 
 
-$4 \times \text{intelligence} + 4 \times \text{healthcare} + 3 \times \text{computer} + \text{electronics}$
+$$4 \times \text{intelligence} + 4 \times \text{healthcare} + 3 \times \text{computer} + \text{electronics}$$
 
-$4 \times \text{Intelligence} + 4 \times \text{electronics} + 3 \times \text{healthcare} + \text{mechanics}$
+Without autodoc
 
-$+3 \text{ if you have medical professional background}$
+$$4 \times \text{Intelligence} + 4 \times \text{electronics} + 3 \times \text{healthcare} + \text{mechanics}$$
 
-$+7 \text{ if you have autodoc background}$
+Your `adjusted_skill` is:
 
-$+30 \text{ if you have a nurse bot}$
-
-$-40 \% \text{ if you are using a salvaged autodoc}$
+$$\begin{aligned} 
+& +3 \text{ if you have medical professional background} \\
+& +7 \text{ if you have autodoc background} \\
+& +30 \text{ if you have a nurse bot} \\ 
+& -40 \% \text{ if you are using a salvaged autodoc} \\
+\end{aligned}
+$$
 
 The `skill_difficulty_parameter` (operation difficulty) is:
 
-$\text{Adjusted skill} \over 4 \times \text{CBM difficulty}$
+$$\text{Adjusted skill} \over 4 \times \text{CBM difficulty}$$
 
 Your `chance_of_success` of operation is:
 
-$\text{Skill difficulty parameter} \over \text{Skill difficulty parameter} + \sqrt{1 \over kill difficulty parameter}$
+$$\text{Skill difficulty parameter} \over \text{Skill difficulty parameter} + \sqrt{1 \over kill difficulty parameter}$$
 
 ## Example
 
 Lets say you have 8 intelligence, 3 healthcare, 3 computer, 4 electronics and want to install a finger lighter at an autodoc with a nursebot:
 
- `adjusted_skill` = $4 \times 8 + 4 \times 3 + 3 \times 3 + 4 + 30 = 87$
+ Your `adjusted_skill` is:
 
-`skill_difficulty_parameter`  = ${87 \over 4 \times 4} = 5.4375$
+ $$4 \times 8 + 4 \times 3 + 3 \times 3 + 4 + 30 = 87$$
+
+The `skill_difficulty_parameter` is:
+
+$${87 \over 4 \times 4} = 5.4375$$
 
 The [finger lighter CBM](https://cdda-guide.nornagon.net/item/bio_lighter) has 4 difficulty.
 
-`chance_of_success` = $100 \times {5.4375 \over 5.4375+ 1 \div \sqrt{5.4375}} = 92.89 \%$
+Your total `chance_of_success` is:
+
+$$100 \times {5.4375 \over 5.4375+ 1 \div \sqrt{5.4375}} = 92.89 \%$$
 
 Which is the same as
 
- $1 - 92.89\% = 7.31 \% \text{ risk of failiure}$
+$$1 - 92.89\% = 7.31 \% \text{ risk of failiure}$$
+
+## External
+
+* [Cardio Fitness Guide](https://www.reddit.com/r/cataclysmdda/comments/1d2nq1x/cardio_fitness_guide/) by Worm Girl ([reddit](https://www.reddit.com/user/WormyWormGirl/), [youtube](https://www.youtube.com/@mutantwormgirl))
