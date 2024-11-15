@@ -287,7 +287,7 @@ $$\begin{aligned}
 & +3 \text{ if you have medical professional background} \\
 & +7 \text{ if you have autodoc background} \\
 & +30 \text{ if you have a nurse bot} \\ 
-& -40 \% \text{ if you are using a salvaged autodoc} \\
+& -40 \\% \text{ if you are using a salvaged autodoc} \\
 \end{aligned}
 $$
 
