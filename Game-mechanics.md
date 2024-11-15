@@ -40,6 +40,7 @@ $$
 + \text{ base move cost} \times {(15 - \text{melee skill}) \over 15} 
 
 -{\text{dexterity} \over 2}
+
 $$
 
 
