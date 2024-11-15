@@ -10,6 +10,7 @@
     - [Some negative dodge modifiers:](#some-negative-dodge-modifiers)
 - [Bionic installation chance](#bionic-installation-chance)
   - [Example](#example)
+  - [External](#external)
 
 # Damage and DPS
 
@@ -161,11 +162,11 @@ The [finger lighter CBM](https://cdda-guide.nornagon.net/item/bio_lighter) has 4
 
 Your total `chance_of_success` is:
 
-$$100 \times {5.4375 \over 5.4375+ 1 \div \sqrt{5.4375}} = 92.89 \%$$
+$$100 \times {5.4375 \over 5.4375+ 1 \div \sqrt{5.4375}} = 92.89 \\%$$
 
 Which is the same as
 
-$$1 - 92.89\% = 7.31 \% \text{ risk of failiure}$$
+$$1 - 92.89\% = 7.31 \\% \text{ risk of failiure}$$
 
 ## External
 
