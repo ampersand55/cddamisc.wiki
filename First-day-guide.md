@@ -223,7 +223,7 @@ But if you consistently die to the point of you not having fun, there are some t
 
 ## Full moon first nights
 
-In the `DESCRIPTION` tab on character creation, press `#` to set cataclysm (and game) start date and set it to `day 72` and hour 8. This means you'll get a full moon the first couple of nights.
+In the `DESCRIPTION` tab on character creation, press `#` to set cataclysm (and game) start date and set it to `day 72` and hour 21. This means you'll get a full moon the first couple of nights.
 
 When there's full moon and clear weather, you get the same vision range as if it was the day, but zombies can't see you. This makes night-raiding towns quite easy, you only need to break their short vision range. In this scenario, you can stay at the evac shelter until around 21:00, and then scavenge the town with much less risk. I would still recommend settings houses on fire, but 
 
