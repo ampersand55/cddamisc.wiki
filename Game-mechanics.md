@@ -46,8 +46,7 @@ Keeping encumbrace on a body part below 5 usually doesn't reduce its limb score.
 
 $$
 \begin{aligned}
-
- \text{balance} &= 0.7 \times \text{torso} + 0.15 \times \text{left arm} + 0.15 \times \text{right arm} \\
+\text{balance} &= 0.7 \times \text{torso} + 0.15 \times \text{left arm} + 0.15 \times \text{right arm} \\
 \text{reaction} &= 0.3 \times \text{head} + 0.7 \times \text{eyes} \\
 \text{vision} &= \text{eyes} \\
 \text{night vis} &= \text{eyes} \\
@@ -62,7 +61,6 @@ $$
 \text{grip} &= 0.5 \times \text{left hand} + 0.5 \times \text{right hand} \\
 \text{move speed} &= 0.5 \times \text{left leg} + 0.5 \times \text{right leg} \\
 \text{footing} &= 0.5 \times \text{left foot} + 0.5 \times \text{right foot} \\
-
 \end{aligned}
 $$
 
@@ -71,8 +69,7 @@ $$
 $$
 
 \begin{aligned}
-
- \text{torso limb scores } &0.7 \times \text{balance} \\
+\text{torso limb scores } &0.7 \times \text{balance} \\
 \text{big head limb scores } &0.3 \times \text{reaction} \\
 \text{head limb scores } &0.3 \times \text{reaction} \\
 \text{eyes limb scores } &\text{vision} \\
@@ -122,8 +119,6 @@ $$
  &2 \times \text{lift} \\
  &5 \times \text{block} \\
  &10 \times \text{consume solid} \\
-
-
 \end{aligned}
 $$
 
@@ -131,7 +126,6 @@ $$
 
 $$
 \begin{aligned}
-
 \text{Aim speed skill modifier} &= (built in) \\
 \text{Aim speed dexterity modifier} &= (built in) \\
 \text{Gun aim speed modifier} &=0.2 \times \text{grip}  +  0.2 \times \text{manip}  +  0.6 \times \text{lift} \\
@@ -160,7 +154,6 @@ $$
 \text{Swimming movement point cost} &={ 1 \over \text{swim} } \\
 \text{Melee attack rolls} &=\text{balance} \\
 \text{Dodge chance modifier} &=1.5 \times \text{balance}  \times  \text{move speed}  \times  \text{footing} \\
-
 \end{aligned}
 $$
 
