@@ -43,16 +43,19 @@ Do you like a specific tileset, but it hasn't been updated in a while? Creating 
     ```
 6. When you create a new world, add the mods under `GRAPHICAL MODS` with the tilesets with higher priority last. Remember to also create a tileset mod for the tileset you are currently using and put it last. 
 
+### Notes
+
 I personally use the UndeadPeople version currently maintained by [Theawesomeboophis](https://github.com/Theawesomeboophis/) as my main tileset, then MShockXotto+ and UltiCa hosted by [I-am-Erk](https://github.com/I-am-Erk/CDDA-Tilesets/) as backups to get e.g. [bestial stalker](https://cdda-guide.nornagon.net/monster/mon_bestial_stalker) and [lashing zombie](https://cdda-guide.nornagon.net/monster/mon_zombie_lashing) that's missing in UndeadPeople (as of 2024-11-20).
 
-If this still feel like too much work and you are using UndeadPeople tileset, I've created a tileset mod that adds some of the missing monsters, mainly taken from [MShockXotto+](https://github.com/I-am-Erk/CDDA-Tilesets/tree/master/gfx/MShockXotto%2B/). It's currently an ugly unoptimized version that adds individual sprites rather than using a sprite sheet, meaning it loads slower. 
+### My graphics mod for UndeadPeople
+
+If this still feel like too much work and you are using [UndeadPeople tileset](https://github.com/Theawesomeboophis/), I've created a tileset mod that adds some of the missing monsters, mainly taken from [MShockXotto+](https://github.com/I-am-Erk/CDDA-Tilesets/tree/master/gfx/MShockXotto%2B/). It's currently an ugly unoptimized version that adds individual sprites rather than using a sprite sheet, meaning it loads slower. 
 
 Download it from here:
 
 * https://github.com/ampersand55/a55_mods
 
-
-# Some  useful links
+# Some useful links
 
 * https://i-am-erk.github.io/CDDA-Tilesets/
 * https://docs.cataclysmdda.org/MODDING.html
