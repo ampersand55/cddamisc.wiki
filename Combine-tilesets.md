@@ -1,4 +1,4 @@
-Do you like a specific tileset, but it hasn't been updated in a while? Creating a custom tileset requires a bit of work, but here's a hack for how to layer tilesets upon each other by converting tilesets to mods, and then loading them in order.
+Do you like a specific tileset, but it hasn't been updated in a while and it's missing some sprites? Updating the tileset yourself or creating a custom tileset requires a bit of work, but here's a hack for how to layer tilesets upon each other by converting tilesets to mods, and then loading them in order.
 
 # Step-by-step guide
 
