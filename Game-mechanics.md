@@ -67,7 +67,6 @@ $$
 ### By body part score
 
 $$
-
 \begin{aligned}
 \text{torso limb scores } &0.7 \times \text{balance} \\
 \text{big head limb scores } &0.3 \times \text{reaction} \\
